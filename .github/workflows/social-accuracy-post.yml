@@ -3,11 +3,10 @@ name: Weekly accuracy post
 # Posts the weekly forecast-accuracy card to Instagram: how close last week's
 # wave-height forecasts landed, scored against NDBC buoy observations.
 #
-# THIS WORKFLOW IS NOT LIVE. The schedule: block below is commented out, so the
-# job can only ever run when I start it by hand from the Actions tab. It cannot
-# fire on its own until those lines are uncommented and pushed.
+# Live since the manual vetting pass on 2026-08-27: the schedule below fires
+# every Sunday and a scheduled run posts for real, with no dry_run input set.
 #
-# Before uncommenting the schedule, check that:
+# That vetting pass confirmed:
 #   1. A manual run with dry_run left on prints a card whose numbers I would be
 #      happy to publish (MAE, pair count, buoy count, date range).
 #   2. A manual run with dry_run off actually lands a post and a Story on the
