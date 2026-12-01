@@ -222,9 +222,9 @@ visitor sees.
 ## Deployment
 
 Self-hosted behind Cloudflare (DNS, CDN, DDoS, free analytics): an LXC container
-on a home Proxmox server reached through a Cloudflare Tunnel, so no inbound port
-is open. Moved off Render in December 2026. The setup, deploy script, cutover
-runbook and rollback notes live in the `surf/` folder of the private homelab repo.
+on a Proxmox server, reached through a Cloudflare Tunnel so no inbound port is
+open. It previously ran on Render. The setup, deploy script, cutover runbook and
+rollback notes live in the `surf/` folder of the private homelab repo.
 
 Deploys are pulled, not pushed: a timer in the container checks `master` every
 five minutes, builds the new commit into its own release directory, runs the test
