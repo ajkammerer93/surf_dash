@@ -1,11 +1,11 @@
 """Tests for the SEO audit's edge-caching probe.
 
 This probe is the only thing watching a setting that cannot be watched any other
-way. Edge caching has no field in Render's Blueprint spec, so unlike the gunicorn
-flags it cannot live in render.yaml and cannot be pinned by test_deploy_config.
-On 2026-08-25 the dashboard read "None" shortly after a Blueprint sync while the
-edge was still demonstrably creating cache entries -- the stored value and the
-behaviour disagreed, and neither announced itself.
+way. Edge caching is a Cloudflare Cache Rule set in the dashboard, so nothing in
+this repo can pin it. (On Render it was a Render dashboard setting, and on
+2026-08-25 it read "None" while the edge was still demonstrably creating cache
+entries -- the stored value and the behaviour disagreed, and neither announced
+itself.)
 
 The cost of missing a reset is not subtle: without the edge, one gunicorn worker
 serves the ocean-basin payload to every visitor individually, which capped the
