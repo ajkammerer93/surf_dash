@@ -304,6 +304,85 @@ def fetch_card(base_url, slug, retries=3, wait_s=25, refuse_on_503=False):
     return None
 
 
+# --- Pre-post image check ----------------------------------------------------
+# Instagram fetches the card itself, so nothing in this script ever looked at
+# the picture before publishing it. On 2026-12-02 the highlight card went out as
+# an empty dark panel: the self-hosted server had no TrueType fonts, every word
+# and number was drawn in Pillow's 10px bitmap default, and the post published
+# cleanly. So every image is now fetched and looked at first, and a card that
+# fails the look is not posted.
+#
+# The look is deliberately simple. Every card is light text and green accents
+# on a near-black canvas, so "how much of the canvas is bright" separates a real
+# card from a blank one by about an order of magnitude: real feed and story
+# cards measure 2-6% of their pixels at or above INK_LUMA (the sparsest is a
+# one-spot regional story), the same cards drawn without fonts measure 0.1-0.7%,
+# and an empty canvas has none. The floor sits between the two.
+EXPECTED_SIZES = {False: (1080, 1350), True: (1080, 1920)}
+INK_LUMA = 100
+MIN_INK_FRACTION = 0.01
+# The top accent bar is bright on every card, blank or not, so it is not ink.
+INK_SKIP_TOP_PX = 14
+
+
+class CardImageRejected(Exception):
+    """The card image is missing, the wrong shape, or reads as blank."""
+
+
+def ink_fraction(img):
+    """Share of the canvas below the accent bar that is bright enough to be
+    text or a chart line. Pillow only, so the posting job stays light."""
+    gray = img.convert('L')
+    w, h = gray.size
+    body = gray.crop((0, min(INK_SKIP_TOP_PX, h), w, h))
+    total = body.size[0] * body.size[1]
+    if not total:
+        return 0.0
+    hist = body.histogram()
+    return sum(hist[INK_LUMA:]) / total
+
+
+def check_card_image(image_url, story=False, get=None):
+    """Fetch the card the way Instagram will and refuse to post a bad one.
+
+    Fails closed: if the image cannot be fetched or decoded, or Pillow is not
+    installed to look at it, the card counts as rejected. Returns the ink
+    fraction for the log when the card passes.
+    """
+    get = get or requests.get
+    try:
+        from PIL import Image
+    except ImportError:
+        raise CardImageRejected('Pillow is not installed, so the card cannot '
+                                'be checked before posting (pip install Pillow)')
+    try:
+        resp = get(image_url, timeout=120)
+    except requests.RequestException as e:
+        raise CardImageRejected(f'could not fetch {image_url}: {e}')
+    if resp.status_code != 200:
+        raise CardImageRejected(f'{image_url} answered HTTP {resp.status_code}')
+    ctype = (resp.headers.get('Content-Type') or '').split(';')[0].strip().lower()
+    if ctype != 'image/jpeg':
+        raise CardImageRejected(f'{image_url} is {ctype or "untyped"}, not image/jpeg')
+    import io
+    try:
+        img = Image.open(io.BytesIO(resp.content))
+        img.load()
+    except Exception as e:
+        raise CardImageRejected(f'{image_url} does not decode as an image: {e}')
+    want = EXPECTED_SIZES[bool(story)]
+    if img.size != want:
+        raise CardImageRejected(f'{image_url} is {img.size[0]}x{img.size[1]}, '
+                                f'expected {want[0]}x{want[1]}')
+    ink = ink_fraction(img)
+    if ink < MIN_INK_FRACTION:
+        raise CardImageRejected(
+            f'{image_url} looks blank: {ink:.2%} of it is text or chart, the '
+            f'floor is {MIN_INK_FRACTION:.1%}. Usually the server has lost its '
+            f'card fonts; open the image to see.')
+    return ink
+
+
 def publish(ig_user_id, token, image_url, caption, story=False):
     """Two-step Graph API publish: create a media container, then publish it.
 
@@ -492,6 +571,31 @@ def main():
             print(f'  FAILED: card response is missing {", ".join(missing)}')
             failures += 1
             continue
+
+        # Look at every image before anything is published (see
+        # check_card_image). Dry runs check too, so a manual dry run is also a
+        # way to see whether the cards are rendering properly.
+        story_url = None if args.no_story else card.get('story_image_url')
+        checks = [] if args.story_only else [('feed', card['image_url'], False)]
+        if story_url:
+            checks.append(('story', story_url, True))
+        rejected = False
+        for what, url, is_story in checks:
+            try:
+                ink = check_card_image(url, story=is_story)
+                print(f'  {what} image check: ok ({ink:.1%} ink)')
+            except CardImageRejected as e:
+                rejected = True
+                print(f'  REFUSING TO POST: {what} image failed its check: {e}')
+                if os.environ.get('GITHUB_ACTIONS'):
+                    print(f'::error::{slug.split("?")[0]} {what} card not '
+                          f'posted: {e}')
+        if rejected:
+            # Feed and story go out as a pair or not at all: a story whose feed
+            # card was held back is the half of the post that makes no sense.
+            failures += 1
+            continue
+
         if args.dry_run:
             print(f"  image:   {card['image_url']}")
             print('  caption:')

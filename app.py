@@ -3660,22 +3660,52 @@ def regions_index():
     return render_template('regions/index.html', regions=REGIONS)
 
 
-# Font paths for OG image rendering. DejaVu ships with both Debian and most
-# Linux distros so this works on Render and on local dev without bundling.
-_OG_FONT_PATHS = {
-    'mono_bold': '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf',
-    'sans_bold': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
-    'sans':      '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
+# Fonts for OG images and the Instagram cards. Bundled in fonts/ so the cards
+# do not depend on what the host happens to have installed.
+#
+# They used to be read from /usr/share/fonts only, on the assumption that every
+# Debian box ships DejaVu. Render's image did; the self-hosted container that
+# took over on 2026-12-01 did not. _load_og_font then fell back to Pillow's
+# 10px bitmap default without a word, every card rendered as a dark panel with
+# microscopic text, and the 2026-12-02 highlight post went out looking blank.
+# The system path stays as a second choice, never as the only one.
+_FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
+_SYSTEM_FONT_DIR = '/usr/share/fonts/truetype/dejavu'
+_OG_FONT_FILES = {
+    'mono_bold': 'DejaVuSansMono-Bold.ttf',
+    'sans_bold': 'DejaVuSans-Bold.ttf',
+    'sans':      'DejaVuSans.ttf',
 }
 
 
+class CardFontUnavailable(RuntimeError):
+    """No usable TrueType font for a card. Raised instead of falling back:
+    a card drawn in Pillow's bitmap default looks blank at Instagram's size,
+    and a 500 that stops the post is better than publishing that."""
+
+
+def _og_font_candidates(kind):
+    name = _OG_FONT_FILES[kind]
+    return [os.path.join(_FONT_DIR, name), os.path.join(_SYSTEM_FONT_DIR, name)]
+
+
 def _load_og_font(kind, size):
-    try:
-        from PIL import ImageFont
-        return ImageFont.truetype(_OG_FONT_PATHS[kind], size)
-    except Exception:
-        from PIL import ImageFont
-        return ImageFont.load_default()
+    from PIL import ImageFont
+    errors = []
+    for path in _og_font_candidates(kind):
+        # Checked first because truetype() given a missing path goes hunting
+        # for the bare file name in the system font folders, which makes what
+        # actually got loaded depend on the host again.
+        if not os.path.isfile(path):
+            errors.append(f'{path}: not found')
+            continue
+        try:
+            return ImageFont.truetype(path, size)
+        except Exception as e:
+            errors.append(f'{path}: {e}')
+    msg = f"no TrueType font for '{kind}' ({'; '.join(errors)})"
+    logger.error(f'Card font unavailable: {msg}')
+    raise CardFontUnavailable(msg)
 
 
 def _render_og_image(slug, location):
