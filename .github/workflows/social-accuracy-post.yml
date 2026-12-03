@@ -61,7 +61,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests
+      # Pillow: instagram_publish.py looks at each card before posting it and
+      # refuses to publish one that reads as blank (2026-12-02).
+      - run: pip install requests Pillow
       - name: Post accuracy card
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
