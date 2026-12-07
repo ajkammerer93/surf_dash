@@ -966,11 +966,15 @@
             /* Padding grows the actual hit area; the matching negative
                margin keeps the header layout close to where it was so
                neighboring buttons barely shift. The glyph is narrower
-               than it is tall, so the padding is uneven on purpose --
-               the previous 10px/12px pass landed at 32x32, still short
-               of the header icon buttons' own 36px, so this rounds up. */
-            padding: 12px 14px;
-            margin: -12px -14px;
+               than it is tall, so the padding is uneven on purpose.
+               The header icon buttons this used to chase have since
+               moved to the 44px WCAG floor themselves, and the last
+               three passes here (12px, then 24x28, then 32x32, then
+               36x36) each undershot their own target, so this sizes
+               off the 44px floor directly, with a couple of pixels of
+               slack rather than landing on the line again. */
+            padding: 17px 19px;
+            margin: -17px -19px;
             line-height: 1;
             transition: color 0.15s;
         }
