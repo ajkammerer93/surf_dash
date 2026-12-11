@@ -87,9 +87,9 @@ jobs:
           line('Search Console', sc, 'search_analytics')
           line('Cloudflare', cf, 'cloudflare')
 
-          # Edge caching is a dashboard-only setting with no render.yaml field,
-          # so a Blueprint sync or a stray click can turn it off and nothing in
-          # the repo would know. Losing it puts one gunicorn worker back to
+          # Edge caching is a Cloudflare dashboard setting (the zone's Cache Rule
+          # for freesurfforecast.com and www), so a stray click can turn it off
+          # and nothing in the repo would know. Losing it puts one gunicorn worker back to
           # serving every byte to every visitor, which presents as "the site
           # feels slow" weeks later rather than as a config change. This is the
           # only thing watching it, so it warns rather than just printing.
@@ -100,7 +100,7 @@ jobs:
               elif not probe.get('cached'):
                   print(f"::warning::EDGE CACHING OFF for {path} "
                         f"({probe.get('label')}): {probe.get('statuses')} "
-                        f"-- check Settings > Edge Caching is set to All files")
+                        f"-- check the Cloudflare Cache Rule still covers this hostname")
               else:
                   print(f"edge cache {path}: {'/'.join(probe.get('statuses', []))}")
 
