@@ -2106,6 +2106,11 @@
             color: var(--text-muted);
             font-size: 11px;
             padding: 12px;
+            animation: session-planner-loading-pulse 1.6s ease-in-out infinite;
+        }
+        @keyframes session-planner-loading-pulse {
+            0%, 100% { opacity: 0.45; }
+            50% { opacity: 1; }
         }
 
         .session-day {
