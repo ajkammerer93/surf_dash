@@ -1739,6 +1739,19 @@
             border-color: rgba(68, 255, 136, 0.4);
         }
 
+        @media (max-width: 700px) {
+            /* Both buttons carry a visible border, so unlike the borderless
+               header icon buttons this has to grow the button itself rather
+               than hide the extra hit area behind a negative margin. */
+            .slider-play-btn, .slider-speed-btn {
+                min-height: 44px;
+                min-width: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
         /* === Current Conditions (stat list) === */
         .stat-list {
             list-style: none;
