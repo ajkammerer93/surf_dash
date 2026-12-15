@@ -570,7 +570,11 @@
             color: var(--text-muted);
             cursor: pointer;
             font-size: 13px;
-            padding: 0 2px;
+            /* Padding grows the actual hit area to the 44px floor; the
+               matching negative margin keeps the header layout where it
+               was, same approach as .panel-btn right next to it. */
+            padding: 16px 15px;
+            margin: -16px -15px;
             line-height: 1;
             transition: color 0.15s;
         }
