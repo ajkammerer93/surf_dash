@@ -570,11 +570,14 @@
             color: var(--text-muted);
             cursor: pointer;
             font-size: 13px;
-            /* Padding grows the actual hit area to the 44px floor; the
+            /* Padding grows the actual hit area past the 44px floor; the
                matching negative margin keeps the header layout where it
-               was, same approach as .panel-btn right next to it. */
-            padding: 16px 15px;
-            margin: -16px -15px;
+               was, same approach as .panel-btn right next to it. The
+               previous pass (16px 15px) undershot to 41x45px - sizing
+               with a few pixels of slack this time instead of landing
+               close to the line again. */
+            padding: 17px 18px;
+            margin: -17px -18px;
             line-height: 1;
             transition: color 0.15s;
         }
