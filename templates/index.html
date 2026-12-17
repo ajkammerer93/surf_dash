@@ -2220,6 +2220,7 @@
         }
 
         .session-info-btn {
+            position: relative;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -2233,6 +2234,15 @@
             cursor: pointer;
             margin-left: 6px;
             flex-shrink: 0;
+        }
+
+        /* Invisible hit-area expansion: keeps the visible dot at 16px but
+           gives it a ~44px tap target, matching the pattern already used for
+           the other small icon buttons on this page. */
+        .session-info-btn::before {
+            content: '';
+            position: absolute;
+            inset: -14px;
         }
 
         .session-info-btn:hover {
