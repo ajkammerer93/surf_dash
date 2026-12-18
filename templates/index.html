@@ -1417,6 +1417,7 @@
         }
 
         .basin-layer-btn {
+            position: relative;
             font-family: var(--font-body);
             /* "LAYERS" must not break over two lines -- it sits in the swell
                map's header, and the header's height is what the rest of the
@@ -1432,6 +1433,23 @@
             border-radius: 3px;
             cursor: pointer;
             transition: all 0.15s;
+        }
+
+        /* Invisible hit-area expansion, same convention as the 7D/16D switch
+           above: the visible button sits in the 6px-padded panel header,
+           with .panel's own overflow:hidden starting right above it, so only
+           ~6px of room exists on top. The rest of the ~44px target is made
+           up below, where the panel content has plenty of space. The
+           dropdown itself opens with z-index: 1100 against this element's
+           z-index: auto, so it keeps hit-testing priority over this invisible
+           area when open. */
+        .basin-layer-btn::before {
+            content: '';
+            position: absolute;
+            top: -6px;
+            bottom: -22px;
+            left: 0;
+            right: 0;
         }
 
         .basin-layer-btn:hover {
