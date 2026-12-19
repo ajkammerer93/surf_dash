@@ -106,9 +106,8 @@ LOG_LEVEL=DEBUG python app.py
 | `scripts/forecast_verification.py` | Snapshots the site's own forecasts at NDBC buoys and scores them; publishes to the `verification-data` branch |
 | `scripts/seo_audit.py` | Collects CI, site-health, Search Console and Cloudflare metrics into a daily snapshot on the `seo-data` branch |
 | `scripts/instagram_publish.py` | Social pipeline publisher (Graph API or dry-run) |
-| `tests/` | 693 tests across SEO, pure functions, mocked upstream failures, the ERDDAP breaker and mirror chain, the wave store and artifact builder, storm-watch analysis, grid precision, cache bounds, deploy config, and the UX/SEO audit collectors |
+| `tests/` | 693 tests across SEO, pure functions, mocked upstream failures, the ERDDAP breaker and mirror chain, the wave store and artifact builder, storm-watch analysis, grid precision, cache bounds, and the UX/SEO audit collectors |
 | `static/sw.js` | Service worker (network-first HTML, 24h offline API fallback) |
-| `render.yaml` | Render Blueprint (adopted -- this file is the source of truth for the live service) |
 | `requirements-dev.txt` | Test-only dependencies, kept out of the runtime install |
 
 ### Page Routes
@@ -127,7 +126,7 @@ LOG_LEVEL=DEBUG python app.py
 | `/about` | About page (includes embed-widget docs) |
 | `/og/<slug>.png` | Per-location OpenGraph image |
 | `/sitemap.xml`, `/robots.txt` | SEO surfaces |
-| `/healthz` | Liveness probe for Render health checks (no upstream I/O) |
+| `/healthz` | Liveness probe for the deploy canary and monitoring (no upstream I/O) |
 
 Old `/?lat=X&lon=Y&name=Z` URLs 301-redirect to `/forecast/<slug>`.
 
@@ -222,30 +221,34 @@ visitor sees.
 
 ## Deployment
 
-Deployed on [Render.com](https://render.com/) behind Cloudflare (DNS, CDN, DDoS, free analytics).
+Self-hosted behind Cloudflare (DNS, CDN, DDoS, free analytics): an LXC container
+on a Proxmox server, reached through a Cloudflare Tunnel so no inbound port is
+open. It previously ran on Render. The setup, deploy script, cutover runbook and
+rollback notes live in the `surf/` folder of the private homelab repo.
 
-`render.yaml` is an adopted Blueprint, so it is the source of truth: a Blueprint
-sync overwrites dashboard settings from this file, and a field that is true of
-the live service but missing here gets reset on the next sync.
-`tests/test_deploy_config.py` pins the fields where that would hurt.
+Deploys are pulled, not pushed: a timer in the container checks `master` every
+five minutes, builds the new commit into its own release directory, runs the test
+suite (`SSR_WARM=0`, as CI does), starts it on a spare port and requires
+`/healthz` to report the new `VERSION` and one forecast page to answer 200, then
+swaps and restarts. A failure at any step leaves the running version serving.
+Python is pinned to 3.11.
 
 ```bash
 gunicorn app:app --bind 0.0.0.0:$PORT --timeout 180 --workers 1 --threads 8 --preload
 ```
 
-Two settings live only in the dashboard, with no Blueprint field to hold them:
+`--timeout 180` because a multi-source outage can legitimately need ~150 s of
+fetch chain (Cloudflare cuts the client at 100 s, but the result still lands in
+the cache). `--workers 1` because the response cache is in-process and populated
+after fork, so a second worker doubles every cache entry, the SSR warmer and the
+upstream load. `--threads 8` because request threads spend nearly all their time
+waiting on upstream APIs.
 
-- **Edge caching** must stay on "All files". Render's own CDN is the caching
-  layer here -- a Cloudflare cache rule in front of it cannot work, because
-  Render fronts customer apps with Cloudflare too and Cloudflare-behind-
-  Cloudflare passes straight through. Responses carry `Cache-Control` per
-  `API_EDGE_TTL`, and any `/api/` path missing from that map gets `no-store`,
-  because Render caches an absent header for two hours by default. A Blueprint
-  sync has silently reset this to "None" once; the daily SEO audit now probes
-  two URLs twice and warns if neither reaches `HIT`.
-- **Health check path** is `/healthz`. Render polls it and will not route
-  traffic to an instance that fails it, which makes a bad deploy roll back
-  instead of going live.
+**Edge caching** is a Cloudflare Cache Rule on the zone: eligible for cache, edge
+TTL from `Cache-Control` if present, bypass if not. Responses carry
+`Cache-Control` per `API_EDGE_TTL`, and any `/api/` path missing from that map
+gets `no-store`. The rule lives only in the Cloudflare dashboard, so the daily
+SEO audit probes two URLs twice and warns if either comes back `DYNAMIC`.
 
 Security baseline: Content-Security-Policy, X-Frame-Options DENY (except `/embed/*`, which allows framing via `frame-ancestors *`), Referrer-Policy, Permissions-Policy, and SRI hashes on CDN script/style tags.
 

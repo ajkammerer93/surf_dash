@@ -744,12 +744,13 @@ EDGE_CACHE_PROBES = (
 def collect_edge_cache():
     """Check the CDN is still caching, because nothing else can.
 
-    Edge caching is a dashboard-only setting -- the Blueprint spec has no field
-    for it, so unlike the gunicorn flags it cannot be pinned in render.yaml or
-    covered by a test. On 2026-08-25, shortly after a Blueprint sync, the
-    dashboard read "None" while the edge was demonstrably still creating cache
-    entries, so the stored value and the observed behaviour can disagree and
-    neither is self-announcing.
+    Edge caching is a dashboard-only setting -- the zone's Cache Rule in
+    Cloudflare ("eligible for cache", edge TTL from Cache-Control if present,
+    bypass if not), which no file in this repo can pin. On Render it was
+    Render's own "Edge caching" setting, and on 2026-08-25 that read "None"
+    while the edge was demonstrably still creating cache entries, so the stored
+    value and the observed behaviour can disagree and neither is
+    self-announcing.
 
     What it costs to miss: before edge caching, one gunicorn worker served the
     19.6 MB ocean-basin payload to every visitor individually, about 2.5s of
