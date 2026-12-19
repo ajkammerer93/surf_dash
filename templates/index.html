@@ -11206,7 +11206,19 @@
             PANEL_NAMES[panelId] = camData.name + ' \u2014 Live Cam';
             buildCamSelect(slotIndex, camIndex != null ? camIndex : 0);
 
-            if (camData.type === 'hls') {
+            // Sunset Beach Pier (XrYV0wKDCMo) renders a solid black box in
+            // the embedded player on mobile viewports only -- desktop embeds
+            // it fine, so this is YouTube's mobile player misbehaving on
+            // this one stream, not our iframe code (see issue #113). A
+            // black panel reads as broken, so fall back to the link-out
+            // card on mobile instead of embedding it there.
+            var effectiveType = camData.type;
+            if (effectiveType === 'youtube' && window.innerWidth <= 700 &&
+                camData.url.indexOf('XrYV0wKDCMo') !== -1) {
+                effectiveType = 'link';
+            }
+
+            if (effectiveType === 'hls') {
                 var video = document.createElement('video');
                 video.style.cssText = 'width:100%;display:block;background:#000;';
                 video.muted = true;
@@ -11238,7 +11250,7 @@
                     badgeEl.textContent = 'Error';
                     badgeEl.style.color = 'var(--status-error)';
                 }
-            } else if (camData.type === 'iframe') {
+            } else if (effectiveType === 'iframe') {
                 var iframe = document.createElement('iframe');
                 iframe.src = camData.url;
                 iframe.style.cssText = 'width:100%;height:100%;border:none;background:#000;';
@@ -11246,7 +11258,7 @@
                 contentEl.appendChild(iframe);
                 badgeEl.textContent = 'Live';
                 badgeEl.style.color = '';
-            } else if (camData.type === 'youtube') {
+            } else if (effectiveType === 'youtube') {
                 // Official YouTube embed (privacy-enhanced domain). The owner
                 // has embedding enabled; player branding, ads, and channel
                 // link stay intact.
@@ -11260,9 +11272,12 @@
                 contentEl.appendChild(yt);
                 badgeEl.textContent = 'Live';
                 badgeEl.style.color = '';
-            } else if (camData.type === 'link') {
+            } else if (effectiveType === 'link') {
                 var wrapper = document.createElement('a');
-                wrapper.href = camData.url;
+                // page_url is the watchable page; camData.url is the embed
+                // src for cams whose primary type is an embed (youtube,
+                // iframe, hls) and isn't something a visitor should land on.
+                wrapper.href = camData.page_url || camData.url;
                 wrapper.target = '_blank';
                 wrapper.rel = 'noopener';
                 wrapper.style.cssText = 'display:block;width:100%;height:100%;position:relative;background:#000;text-decoration:none;';
