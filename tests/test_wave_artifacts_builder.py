@@ -120,6 +120,46 @@ class TestTileGeometry:
             assert (lat0, lon0) in tiles, c['name']
 
 
+class TestHttpRetry:
+    """_http() against the transient SSL/connection errors S3 throws."""
+
+    def test_retries_then_succeeds(self, monkeypatch):
+        m = _module()
+        calls = []
+
+        class FakeResp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def read(self):
+                return b'ok'
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(1)
+            if len(calls) < 3:
+                raise TimeoutError('handshake timed out')
+            return FakeResp()
+
+        monkeypatch.setattr(m.urllib.request, 'urlopen', fake_urlopen)
+        monkeypatch.setattr(m.time, 'sleep', lambda s: None)
+        assert m._http('https://example.com/x') == b'ok'
+        assert len(calls) == 3
+
+    def test_exhausts_attempts_and_raises(self, monkeypatch):
+        m = _module()
+
+        def fake_urlopen(req, timeout=None):
+            raise TimeoutError('handshake timed out')
+
+        monkeypatch.setattr(m.urllib.request, 'urlopen', fake_urlopen)
+        monkeypatch.setattr(m.time, 'sleep', lambda s: None)
+        with pytest.raises(TimeoutError):
+            m._http('https://example.com/x', attempts=3)
+
+
 class TestFloat16Tolerance:
     def test_representative_heights_survive(self):
         m = _module()

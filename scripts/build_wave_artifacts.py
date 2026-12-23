@@ -37,6 +37,7 @@ import io
 import json
 import os
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -96,12 +97,18 @@ TILE_SIZE_DEG = 20
 TILE_HALO_DEG = 2.5
 
 
-def _http(url, rng=None, timeout=60):
+def _http(url, rng=None, timeout=60, attempts=3):
     req = urllib.request.Request(url)
     if rng:
         req.add_header("Range", f"bytes={rng[0]}-{rng[1]}")
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except Exception:
+            if attempt == attempts - 1:
+                raise
+            time.sleep(5 * (attempt + 1))
 
 
 def _exists(url):
