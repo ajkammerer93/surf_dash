@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T21:30:57Z",
+  "generated": "2026-12-25T21:35:45Z",
   "base_url": "https://freesurfforecast.com",
   "build": {
-    "git_sha": "5ae32ebd468d1bc156e3c249bcddfdd163d3b721",
-    "git_short": "5ae32ebd",
-    "version": "v0.11.158"
+    "git_sha": "535cd8543437c9d85d2d03474402a089f9c89cc9",
+    "git_short": "535cd854",
+    "version": "v0.11.159"
   },
   "palette": {
     "count": 19,
@@ -135,86 +135,18 @@
       "onboarding_dismissed": true,
       "status": 200,
       "networkidle_timeout": "Page.wait_for_load_state: Timeout 15000ms exceeded.",
-      "ttfb_ms": 50,
-      "dcl_ms": 356,
-      "load_ms": 373,
-      "transfer_bytes": 134924,
+      "ttfb_ms": 33,
+      "dcl_ms": 292,
+      "load_ms": 306,
+      "transfer_bytes": 134930,
       "theme_applied": "dark",
       "title": "Surf Forecast for Surf City, North Carolina, NC | Free Surf Forecast",
-      "cls": 0.0065,
+      "cls": 0.0048,
       "cls_shifts": 1,
       "cls_top_shifts": [
         {
-          "value": 0.00653,
-          "start_ms": 3245,
-          "phase": "load",
-          "source_count": 5,
-          "sources": [
-            {
-              "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5)",
-              "previous_rect": {
-                "x": 11,
-                "y": 678,
-                "w": 184,
-                "h": 93
-              },
-              "current_rect": {
-                "x": 11,
-                "y": 685,
-                "w": 184,
-                "h": 86
-              }
-            },
-            {
-              "selector": "li#tide-stat-item",
-              "previous_rect": {
-                "x": 195,
-                "y": 678,
-                "w": 184,
-                "h": 93
-              },
-              "current_rect": {
-                "x": 195,
-                "y": 685,
-                "w": 184,
-                "h": 86
-              }
-            },
-            {
-              "selector": "li#wind-stat-item",
-              "previous_rect": {
-                "x": 195,
-                "y": 611,
-                "w": 184,
-                "h": 67
-              },
-              "current_rect": {
-                "x": 195,
-                "y": 615,
-                "w": 184,
-                "h": 70
-              }
-            },
-            {
-              "selector": "li#wave-dir-stat-item",
-              "previous_rect": {
-                "x": 11,
-                "y": 611,
-                "w": 184,
-                "h": 67
-              },
-              "current_rect": {
-                "x": 11,
-                "y": 615,
-                "w": 184,
-                "h": 70
-              }
-            }
-          ]
-        },
-        {
           "value": 0.0059,
-          "start_ms": 19542,
+          "start_ms": 19488,
           "phase": "scroll",
           "source_count": 5,
           "sources": [
@@ -279,15 +211,83 @@
               }
             }
           ]
+        },
+        {
+          "value": 0.00476,
+          "start_ms": 3360,
+          "phase": "load",
+          "source_count": 5,
+          "sources": [
+            {
+              "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5)",
+              "previous_rect": {
+                "x": 11,
+                "y": 678,
+                "w": 184,
+                "h": 93
+              },
+              "current_rect": {
+                "x": 11,
+                "y": 688,
+                "w": 184,
+                "h": 83
+              }
+            },
+            {
+              "selector": "li#tide-stat-item",
+              "previous_rect": {
+                "x": 195,
+                "y": 678,
+                "w": 184,
+                "h": 93
+              },
+              "current_rect": {
+                "x": 195,
+                "y": 688,
+                "w": 184,
+                "h": 83
+              }
+            },
+            {
+              "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(1) > span.stat-right:nth-of-type(2)",
+              "previous_rect": {
+                "x": 17,
+                "y": 577,
+                "w": 40,
+                "h": 15
+              },
+              "current_rect": {
+                "x": 17,
+                "y": 571,
+                "w": 163,
+                "h": 26
+              }
+            },
+            {
+              "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(2) > span.stat-right:nth-of-type(2)",
+              "previous_rect": {
+                "x": 201,
+                "y": 577,
+                "w": 40,
+                "h": 15
+              },
+              "current_rect": {
+                "x": 201,
+                "y": 571,
+                "w": 146,
+                "h": 26
+              }
+            }
+          ]
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 3260,
+      "lcp_ms": 3376,
       "scroll": {
         "scroll_height": 3874,
         "steps": 7
       },
-      "cls_after_scroll": 0.0124,
+      "cls_after_scroll": 0.0107,
       "cls_shifts_after_scroll": 2,
       "overflow": {
         "scroll_width": 390,
@@ -536,7 +536,7 @@
         ]
       },
       "tiny_text": {
-        "count": 275,
+        "count": 271,
         "items": [
           {
             "selector": "h1#location-name",
@@ -559,26 +559,6 @@
             "text": "\u22ee"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -586,7 +566,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -596,7 +576,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 1mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -606,7 +586,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 5mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.hour:nth-of-type(1)",
@@ -616,7 +596,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 9mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -626,7 +606,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 16mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -636,7 +616,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 13mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -646,7 +626,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 13mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div.grid-stack-item-content > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -671,12 +651,12 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "8.2 ft"
+            "text": "6.9 ft"
           },
           {
             "selector": "span#ctx_wave_height",
             "font_size": 9,
-            "text": "Double overhead+ \u2014 experts only"
+            "text": "Overhead \u2014 experienced surfers"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(2) > span.stat-label:nth-of-type(1)",
@@ -686,12 +666,12 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.5 s"
+            "text": "9.1 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
@@ -701,7 +681,7 @@
           {
             "selector": "span#current_wave_direction",
             "font_size": 11,
-            "text": "SSE 147\u00b0"
+            "text": "SE 145\u00b0"
           },
           {
             "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
@@ -711,17 +691,17 @@
           {
             "selector": "span#current_wind_speed",
             "font_size": 11,
-            "text": "18 mph"
+            "text": "4 mph"
           },
           {
             "selector": "span#current_wind_direction",
             "font_size": 11,
-            "text": "SE 140\u00b0"
+            "text": "W 269\u00b0"
           },
           {
             "selector": "span#ctx_wind",
             "font_size": 9,
-            "text": "Onshore \u2014 choppy, disorganized"
+            "text": "Light cross-shore \u2014 minor texture"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5) > span.stat-label:nth-of-type(1)",
@@ -731,12 +711,32 @@
           {
             "selector": "span#current_air_temp",
             "font_size": 11,
-            "text": "65\u00b0F air"
+            "text": "42\u00b0F air"
           },
           {
             "selector": "span#current_water_temp",
             "font_size": 11,
-            "text": "58\u00b0F water"
+            "text": "57\u00b0F water"
+          },
+          {
+            "selector": "span#ctx_wetsuit",
+            "font_size": 9,
+            "text": "4/3 fullsuit + booties"
+          },
+          {
+            "selector": "li#tide-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Tides"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(1)",
+            "font_size": 9,
+            "text": "\u25bc -0.6ft 7:24p Dec 25"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(2)",
+            "font_size": 9,
+            "text": "\u25b2 4.0ft 1:17a Dec 26"
           }
         ],
         "threshold_px": 12
@@ -771,7 +771,7 @@
         "low_count": 0
       },
       "screenshot": "shots/home-mobile-dark.jpg",
-      "screenshot_bytes": 404613,
+      "screenshot_bytes": 406022,
       "console": {
         "warning": 2
       },
@@ -812,10 +812,10 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 52,
-      "dcl_ms": 307,
-      "load_ms": 313,
-      "transfer_bytes": 134924,
+      "ttfb_ms": 31,
+      "dcl_ms": 185,
+      "load_ms": 192,
+      "transfer_bytes": 134930,
       "theme_applied": "light",
       "title": "Surf Forecast for Surf City, North Carolina, NC | Free Surf Forecast",
       "cls": 0.0,
@@ -823,7 +823,7 @@
       "cls_top_shifts": [
         {
           "value": 0.0059,
-          "start_ms": 6508,
+          "start_ms": 6391,
           "phase": "scroll",
           "source_count": 5,
           "sources": [
@@ -891,7 +891,7 @@
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 660,
+      "lcp_ms": 620,
       "scroll": {
         "scroll_height": 3874,
         "steps": 7
@@ -1145,7 +1145,7 @@
         ]
       },
       "tiny_text": {
-        "count": 275,
+        "count": 271,
         "items": [
           {
             "selector": "h1#location-name",
@@ -1168,26 +1168,6 @@
             "text": "\u22ee"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -1195,7 +1175,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -1205,7 +1185,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 1mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -1215,7 +1195,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 5mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.hour:nth-of-type(1)",
@@ -1225,7 +1205,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 9mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -1235,7 +1215,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 16mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -1245,7 +1225,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 13mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -1255,7 +1235,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 13mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div.grid-stack-item-content > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -1280,12 +1260,12 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "8.2 ft"
+            "text": "6.9 ft"
           },
           {
             "selector": "span#ctx_wave_height",
             "font_size": 9,
-            "text": "Double overhead+ \u2014 experts only"
+            "text": "Overhead \u2014 experienced surfers"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(2) > span.stat-label:nth-of-type(1)",
@@ -1295,12 +1275,12 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.5 s"
+            "text": "9.1 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
@@ -1310,7 +1290,7 @@
           {
             "selector": "span#current_wave_direction",
             "font_size": 11,
-            "text": "SSE 147\u00b0"
+            "text": "SE 145\u00b0"
           },
           {
             "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
@@ -1320,17 +1300,17 @@
           {
             "selector": "span#current_wind_speed",
             "font_size": 11,
-            "text": "18 mph"
+            "text": "4 mph"
           },
           {
             "selector": "span#current_wind_direction",
             "font_size": 11,
-            "text": "SE 140\u00b0"
+            "text": "W 269\u00b0"
           },
           {
             "selector": "span#ctx_wind",
             "font_size": 9,
-            "text": "Onshore \u2014 choppy, disorganized"
+            "text": "Light cross-shore \u2014 minor texture"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5) > span.stat-label:nth-of-type(1)",
@@ -1340,12 +1320,32 @@
           {
             "selector": "span#current_air_temp",
             "font_size": 11,
-            "text": "65\u00b0F air"
+            "text": "42\u00b0F air"
           },
           {
             "selector": "span#current_water_temp",
             "font_size": 11,
-            "text": "58\u00b0F water"
+            "text": "57\u00b0F water"
+          },
+          {
+            "selector": "span#ctx_wetsuit",
+            "font_size": 9,
+            "text": "4/3 fullsuit + booties"
+          },
+          {
+            "selector": "li#tide-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Tides"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(1)",
+            "font_size": 9,
+            "text": "\u25bc -0.6ft 7:24p Dec 25"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(2)",
+            "font_size": 9,
+            "text": "\u25b2 4.0ft 1:17a Dec 26"
           }
         ],
         "threshold_px": 12
@@ -1380,7 +1380,7 @@
         "low_count": 0
       },
       "screenshot": "shots/home-mobile-light.jpg",
-      "screenshot_bytes": 437788,
+      "screenshot_bytes": 440502,
       "console": {
         "warning": 2
       },
@@ -1394,7 +1394,20 @@
           "text": "No available adapters."
         }
       ],
-      "failed_requests": []
+      "failed_requests": [
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/203/145",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/204/145",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        }
+      ]
     },
     {
       "key": "/|desktop|dark",
@@ -1408,18 +1421,18 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 49,
-      "dcl_ms": 303,
-      "load_ms": 308,
-      "transfer_bytes": 134924,
+      "ttfb_ms": 24,
+      "dcl_ms": 181,
+      "load_ms": 187,
+      "transfer_bytes": 134930,
       "theme_applied": "dark",
       "title": "Surf Forecast for Surf City, North Carolina, NC | Free Surf Forecast",
       "cls": 0.0058,
-      "cls_shifts": 2,
+      "cls_shifts": 3,
       "cls_top_shifts": [
         {
-          "value": 0.00533,
-          "start_ms": 688,
+          "value": 0.00531,
+          "start_ms": 626,
           "phase": "load",
           "source_count": 5,
           "sources": [
@@ -1427,13 +1440,13 @@
               "selector": "li#tide-stat-item",
               "previous_rect": {
                 "x": 240,
-                "y": 500,
+                "y": 501,
                 "w": 229,
                 "h": 93
               },
               "current_rect": {
                 "x": 240,
-                "y": 507,
+                "y": 508,
                 "w": 229,
                 "h": 86
               }
@@ -1442,13 +1455,13 @@
               "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5)",
               "previous_rect": {
                 "x": 11,
-                "y": 500,
+                "y": 501,
                 "w": 229,
                 "h": 93
               },
               "current_rect": {
                 "x": 11,
-                "y": 507,
+                "y": 508,
                 "w": 229,
                 "h": 86
               }
@@ -1457,13 +1470,13 @@
               "selector": "li#wind-stat-item",
               "previous_rect": {
                 "x": 240,
-                "y": 433,
+                "y": 435,
                 "w": 229,
                 "h": 67
               },
               "current_rect": {
                 "x": 240,
-                "y": 437,
+                "y": 438,
                 "w": 229,
                 "h": 70
               }
@@ -1472,13 +1485,13 @@
               "selector": "li#wave-dir-stat-item",
               "previous_rect": {
                 "x": 11,
-                "y": 433,
+                "y": 435,
                 "w": 229,
                 "h": 67
               },
               "current_rect": {
                 "x": 11,
-                "y": 437,
+                "y": 438,
                 "w": 229,
                 "h": 70
               }
@@ -1486,10 +1499,10 @@
           ]
         },
         {
-          "value": 0.00047,
-          "start_ms": 309,
+          "value": 0.00038,
+          "start_ms": 190,
           "phase": "load",
-          "source_count": 2,
+          "source_count": 1,
           "sources": [
             {
               "selector": "body > header.header-wrap > nav.header-toolbar > div.header-toolbar-right:nth-of-type(2)",
@@ -1505,7 +1518,68 @@
                 "w": 448,
                 "h": 22
               }
+            }
+          ]
+        },
+        {
+          "value": 0.00022,
+          "start_ms": 6017,
+          "phase": "scroll",
+          "source_count": 3,
+          "sources": [
+            {
+              "selector": "(detached)",
+              "previous_rect": {
+                "x": 1282,
+                "y": 705,
+                "w": 68,
+                "h": 45
+              },
+              "current_rect": {
+                "x": 1235,
+                "y": 705,
+                "w": 68,
+                "h": 45
+              }
             },
+            {
+              "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2)",
+              "previous_rect": {
+                "x": 1358,
+                "y": 704,
+                "w": 79,
+                "h": 39
+              },
+              "current_rect": {
+                "x": 1310,
+                "y": 704,
+                "w": 127,
+                "h": 39
+              }
+            },
+            {
+              "selector": "div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(1) > div.basin-layer-menu > button.basin-layer-btn",
+              "previous_rect": {
+                "x": 1281,
+                "y": 710,
+                "w": 70,
+                "h": 19
+              },
+              "current_rect": {
+                "x": 1234,
+                "y": 710,
+                "w": 70,
+                "h": 19
+              }
+            }
+          ]
+        },
+        {
+          "value": 6e-05,
+          "start_ms": 170,
+          "phase": "load",
+          "source_count": 1,
+          "sources": [
             {
               "selector": "body > header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2)",
               "previous_rect": {
@@ -1522,661 +1596,15 @@
               }
             }
           ]
-        },
-        {
-          "value": 0.00022,
-          "start_ms": 6305,
-          "phase": "scroll",
-          "source_count": 3,
-          "sources": [
-            {
-              "selector": "(detached)",
-              "previous_rect": {
-                "x": 1282,
-                "y": 703,
-                "w": 68,
-                "h": 45
-              },
-              "current_rect": {
-                "x": 1235,
-                "y": 703,
-                "w": 68,
-                "h": 45
-              }
-            },
-            {
-              "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2)",
-              "previous_rect": {
-                "x": 1358,
-                "y": 702,
-                "w": 79,
-                "h": 39
-              },
-              "current_rect": {
-                "x": 1310,
-                "y": 702,
-                "w": 127,
-                "h": 39
-              }
-            },
-            {
-              "selector": "div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(1) > div.basin-layer-menu > button.basin-layer-btn",
-              "previous_rect": {
-                "x": 1281,
-                "y": 708,
-                "w": 70,
-                "h": 19
-              },
-              "current_rect": {
-                "x": 1234,
-                "y": 708,
-                "w": 70,
-                "h": 19
-              }
-            }
-          ]
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 708,
+      "lcp_ms": 644,
       "scroll": {
-        "scroll_height": 2551,
+        "scroll_height": 2552,
         "steps": 4
       },
       "cls_after_scroll": 0.006,
-      "cls_shifts_after_scroll": 3,
-      "overflow": {
-        "scroll_width": 1440,
-        "inner_width": 1440,
-        "overflows": false,
-        "offenders": [
-          {
-            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions > button.panel-btn:nth-of-type(2)",
-            "right": 1446,
-            "width": 46,
-            "position": "static",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(3) > button.panel-btn",
-            "right": 1446,
-            "width": 46,
-            "position": "static",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2) > button.panel-btn",
-            "right": 1446,
-            "width": 46,
-            "position": "static",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(4)",
-            "right": 1609,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(6)",
-            "right": 1609,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div#buoy-map > div.leaflet-pane.leaflet-map-pane:nth-of-type(1) > div.leaflet-pane.leaflet-overlay-pane:nth-of-type(3) > svg",
-            "right": 1464,
-            "width": 431,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2) > button.panel-btn",
-            "right": 1446,
-            "width": 46,
-            "position": "static",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted:nth-of-type(1) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(14)",
-            "right": 1525,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted:nth-of-type(1) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(16)",
-            "right": 1525,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted:nth-of-type(1) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(18)",
-            "right": 1525,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer:nth-of-type(2) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(14)",
-            "right": 1525,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer:nth-of-type(2) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(16)",
-            "right": 1525,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer:nth-of-type(2) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(18)",
-            "right": 1525,
-            "width": 256,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div#map-swell > div.leaflet-pane.leaflet-map-pane:nth-of-type(1) > div.leaflet-pane.leaflet-fieldBase-pane:nth-of-type(8) > img.leaflet-image-layer.leaflet-zoom-animated",
-            "right": 47582,
-            "width": 65536,
-            "position": "absolute",
-            "clipped_by_ancestor": true
-          },
-          {
-            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2) > button.panel-btn",
-            "right": 1446,
-            "width": 46,
-            "position": "static",
-            "clipped_by_ancestor": true
-          }
-        ],
-        "offender_count": 15,
-        "clipped_count": 15
-      },
-      "tiny_text": {
-        "count": 277,
-        "items": [
-          {
-            "selector": "span#header-clock",
-            "font_size": 11,
-            "text": "21:32:01"
-          },
-          {
-            "selector": "header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2) > span.header-version:nth-of-type(2)",
-            "font_size": 9,
-            "text": "v0.11.158"
-          },
-          {
-            "selector": "h1#location-name",
-            "font_size": 11,
-            "text": "Surf City, North Carolina"
-          },
-          {
-            "selector": "span#display-lat",
-            "font_size": 10,
-            "text": "34.43"
-          },
-          {
-            "selector": "nav.header-toolbar > div.header-toolbar-left:nth-of-type(1) > button.header-location-btn > span.header-coords",
-            "font_size": 10,
-            "text": ","
-          },
-          {
-            "selector": "span#display-lon",
-            "font_size": 10,
-            "text": "-77.55"
-          },
-          {
-            "selector": "span#skill-level-label",
-            "font_size": 10,
-            "text": "All Levels"
-          },
-          {
-            "selector": "button#panels-toggle-btn > span.btn-text:nth-of-type(1)",
-            "font_size": 10,
-            "text": "Panels \u25be"
-          },
-          {
-            "selector": "button#alert-btn > span.btn-text:nth-of-type(1)",
-            "font_size": 10,
-            "text": "Alerts"
-          },
-          {
-            "selector": "nav.header-toolbar > div.header-toolbar-right:nth-of-type(2) > button.header-btn.mobile-collapse:nth-of-type(2) > span.btn-text:nth-of-type(1)",
-            "font_size": 10,
-            "text": "Share"
-          },
-          {
-            "selector": "span#units-toggle-label",
-            "font_size": 10,
-            "text": "ft"
-          },
-          {
-            "selector": "button#page-fullscreen-btn",
-            "font_size": 10,
-            "text": "\u26f6"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
-            "selector": "section#forecast-hero > header.forecast-hero-header > h2",
-            "font_size": 11,
-            "text": "Next 6 Hours"
-          },
-          {
-            "selector": "span#forecast-hero-sub",
-            "font_size": 10,
-            "text": "Thu, Dec 24"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
-            "font_size": 11,
-            "text": "Now"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
-            "font_size": 10,
-            "text": "9s \u00b7 1mph"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
-            "font_size": 11,
-            "text": "6PM"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.meta:nth-of-type(3)",
-            "font_size": 10,
-            "text": "9s \u00b7 5mph"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.hour:nth-of-type(1)",
-            "font_size": 11,
-            "text": "7PM"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
-            "font_size": 10,
-            "text": "9s \u00b7 9mph"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
-            "font_size": 11,
-            "text": "8PM"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
-            "font_size": 10,
-            "text": "9s \u00b7 16mph"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
-            "font_size": 11,
-            "text": "9PM"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
-            "font_size": 10,
-            "text": "9s \u00b7 13mph"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
-            "font_size": 11,
-            "text": "10PM"
-          },
-          {
-            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
-            "font_size": 10,
-            "text": "9s \u00b7 13mph"
-          },
-          {
-            "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
-            "font_size": 11,
-            "text": "Current Conditions"
-          },
-          {
-            "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-location:nth-of-type(2)",
-            "font_size": 9,
-            "text": "Surf City, North Carolina"
-          },
-          {
-            "selector": "span#data-staleness-badge",
-            "font_size": 9,
-            "text": "Live"
-          },
-          {
-            "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(1) > span.stat-label:nth-of-type(1)",
-            "font_size": 10,
-            "text": "Wave Height"
-          },
-          {
-            "selector": "span#current_wave_height",
-            "font_size": 11,
-            "text": "8.2 ft"
-          },
-          {
-            "selector": "span#ctx_wave_height",
-            "font_size": 9,
-            "text": "Double overhead+ \u2014 experts only"
-          },
-          {
-            "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(2) > span.stat-label:nth-of-type(1)",
-            "font_size": 10,
-            "text": "Wave Period"
-          },
-          {
-            "selector": "span#current_wave_period",
-            "font_size": 11,
-            "text": "7.5 s"
-          },
-          {
-            "selector": "span#ctx_wave_period",
-            "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
-          },
-          {
-            "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
-            "font_size": 10,
-            "text": "Wave Direction"
-          }
-        ],
-        "threshold_px": 12
-      },
-      "images": {
-        "total": 46,
-        "missing_alt": 0,
-        "empty_alt": 46,
-        "no_dimensions": 46,
-        "failed": 0,
-        "failed_src": []
-      },
-      "headings": {
-        "levels": [
-          1,
-          2,
-          2
-        ],
-        "h1_count": 1,
-        "h1_text": [
-          "Surf City, North Carolina"
-        ],
-        "total": 3,
-        "hidden": 1,
-        "skips": []
-      },
-      "contrast": {
-        "sampled": 349,
-        "unparsed": 0,
-        "indeterminate": 22,
-        "low": [],
-        "low_count": 0
-      },
-      "screenshot": "shots/home-desktop-dark.jpg",
-      "screenshot_bytes": 329209,
-      "console": {
-        "warning": 2
-      },
-      "console_samples": [
-        {
-          "level": "warning",
-          "text": "No available adapters."
-        },
-        {
-          "level": "warning",
-          "text": "No available adapters."
-        }
-      ],
-      "failed_requests": []
-    },
-    {
-      "key": "/|desktop|light",
-      "path": "/",
-      "viewport": "desktop",
-      "theme": "light",
-      "url": "https://freesurfforecast.com/",
-      "viewport_size": {
-        "width": 1440,
-        "height": 900
-      },
-      "onboarding_dismissed": true,
-      "status": 200,
-      "ttfb_ms": 50,
-      "dcl_ms": 317,
-      "load_ms": 337,
-      "transfer_bytes": 135076,
-      "theme_applied": "light",
-      "title": "Surf Forecast for Surf City, North Carolina, NC | Free Surf Forecast",
-      "cls": 0.0011,
-      "cls_shifts": 3,
-      "cls_top_shifts": [
-        {
-          "value": 0.00047,
-          "start_ms": 336,
-          "phase": "load",
-          "source_count": 2,
-          "sources": [
-            {
-              "selector": "body > header.header-wrap > nav.header-toolbar > div.header-toolbar-right:nth-of-type(2)",
-              "previous_rect": {
-                "x": 1050,
-                "y": 39,
-                "w": 376,
-                "h": 22
-              },
-              "current_rect": {
-                "x": 978,
-                "y": 39,
-                "w": 448,
-                "h": 22
-              }
-            },
-            {
-              "selector": "body > header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2)",
-              "previous_rect": {
-                "x": 1345,
-                "y": 7,
-                "w": 81,
-                "h": 17
-              },
-              "current_rect": {
-                "x": 1292,
-                "y": 7,
-                "w": 134,
-                "h": 17
-              }
-            }
-          ]
-        },
-        {
-          "value": 0.00035,
-          "start_ms": 575,
-          "phase": "load",
-          "source_count": 3,
-          "sources": [
-            {
-              "selector": "(detached)",
-              "previous_rect": {
-                "x": 1376,
-                "y": 608,
-                "w": 36,
-                "h": 44
-              },
-              "current_rect": {
-                "x": 1265,
-                "y": 608,
-                "w": 36,
-                "h": 44
-              }
-            },
-            {
-              "selector": "(detached)",
-              "previous_rect": {
-                "x": 1345,
-                "y": 608,
-                "w": 30,
-                "h": 44
-              },
-              "current_rect": {
-                "x": 1234,
-                "y": 608,
-                "w": 30,
-                "h": 44
-              }
-            },
-            {
-              "selector": "div#horizon-switch > button:nth-of-type(2)",
-              "previous_rect": {
-                "x": 1375,
-                "y": 614,
-                "w": 37,
-                "h": 16
-              },
-              "current_rect": {
-                "x": 1264,
-                "y": 614,
-                "w": 37,
-                "h": 16
-              }
-            }
-          ]
-        },
-        {
-          "value": 0.00033,
-          "start_ms": 852,
-          "phase": "load",
-          "source_count": 3,
-          "sources": [
-            {
-              "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5)",
-              "previous_rect": {
-                "x": 11,
-                "y": 518,
-                "w": 229,
-                "h": 75
-              },
-              "current_rect": {
-                "x": 11,
-                "y": 507,
-                "w": 229,
-                "h": 86
-              }
-            },
-            {
-              "selector": "li#wind-stat-item",
-              "previous_rect": {
-                "x": 240,
-                "y": 443,
-                "w": 229,
-                "h": 76
-              },
-              "current_rect": {
-                "x": 240,
-                "y": 437,
-                "w": 229,
-                "h": 70
-              }
-            },
-            {
-              "selector": "li#wave-dir-stat-item",
-              "previous_rect": {
-                "x": 11,
-                "y": 443,
-                "w": 229,
-                "h": 76
-              },
-              "current_rect": {
-                "x": 11,
-                "y": 437,
-                "w": 229,
-                "h": 70
-              }
-            }
-          ]
-        },
-        {
-          "value": 0.00022,
-          "start_ms": 6336,
-          "phase": "scroll",
-          "source_count": 3,
-          "sources": [
-            {
-              "selector": "(detached)",
-              "previous_rect": {
-                "x": 1282,
-                "y": 703,
-                "w": 68,
-                "h": 45
-              },
-              "current_rect": {
-                "x": 1235,
-                "y": 703,
-                "w": 68,
-                "h": 45
-              }
-            },
-            {
-              "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2)",
-              "previous_rect": {
-                "x": 1358,
-                "y": 702,
-                "w": 79,
-                "h": 39
-              },
-              "current_rect": {
-                "x": 1310,
-                "y": 702,
-                "w": 127,
-                "h": 39
-              }
-            },
-            {
-              "selector": "div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(1) > div.basin-layer-menu > button.basin-layer-btn",
-              "previous_rect": {
-                "x": 1281,
-                "y": 708,
-                "w": 70,
-                "h": 19
-              },
-              "current_rect": {
-                "x": 1234,
-                "y": 708,
-                "w": 70,
-                "h": 19
-              }
-            }
-          ]
-        }
-      ],
-      "cls_shifts_dropped": 0,
-      "lcp_ms": 868,
-      "scroll": {
-        "scroll_height": 2551,
-        "steps": 4
-      },
-      "cls_after_scroll": 0.0014,
       "cls_shifts_after_scroll": 4,
       "overflow": {
         "scroll_width": 1440,
@@ -2293,17 +1721,17 @@
         "clipped_count": 15
       },
       "tiny_text": {
-        "count": 277,
+        "count": 273,
         "items": [
           {
             "selector": "span#header-clock",
             "font_size": 11,
-            "text": "21:32:18"
+            "text": "21:36:48"
           },
           {
             "selector": "header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2) > span.header-version:nth-of-type(2)",
             "font_size": 9,
-            "text": "v0.11.158"
+            "text": "v0.11.159"
           },
           {
             "selector": "h1#location-name",
@@ -2356,26 +1784,6 @@
             "text": "\u26f6"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -2383,7 +1791,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -2393,7 +1801,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 1mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -2403,7 +1811,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 5mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.hour:nth-of-type(1)",
@@ -2413,7 +1821,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 9mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -2423,7 +1831,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 16mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -2433,7 +1841,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 13mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -2443,7 +1851,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 13mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -2468,12 +1876,12 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "8.2 ft"
+            "text": "6.9 ft"
           },
           {
             "selector": "span#ctx_wave_height",
             "font_size": 9,
-            "text": "Double overhead+ \u2014 experts only"
+            "text": "Overhead \u2014 experienced surfers"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(2) > span.stat-label:nth-of-type(1)",
@@ -2483,17 +1891,585 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.5 s"
+            "text": "9.1 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
             "font_size": 10,
             "text": "Wave Direction"
+          },
+          {
+            "selector": "span#current_wave_direction",
+            "font_size": 11,
+            "text": "SE 145\u00b0"
+          },
+          {
+            "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wind"
+          },
+          {
+            "selector": "span#current_wind_speed",
+            "font_size": 11,
+            "text": "4 mph"
+          },
+          {
+            "selector": "span#current_wind_direction",
+            "font_size": 11,
+            "text": "W 269\u00b0"
+          }
+        ],
+        "threshold_px": 12
+      },
+      "images": {
+        "total": 46,
+        "missing_alt": 0,
+        "empty_alt": 46,
+        "no_dimensions": 46,
+        "failed": 0,
+        "failed_src": []
+      },
+      "headings": {
+        "levels": [
+          1,
+          2,
+          2
+        ],
+        "h1_count": 1,
+        "h1_text": [
+          "Surf City, North Carolina"
+        ],
+        "total": 3,
+        "hidden": 1,
+        "skips": []
+      },
+      "contrast": {
+        "sampled": 349,
+        "unparsed": 0,
+        "indeterminate": 22,
+        "low": [],
+        "low_count": 0
+      },
+      "screenshot": "shots/home-desktop-dark.jpg",
+      "screenshot_bytes": 329646,
+      "console": {
+        "warning": 2
+      },
+      "console_samples": [
+        {
+          "level": "warning",
+          "text": "No available adapters."
+        },
+        {
+          "level": "warning",
+          "text": "No available adapters."
+        }
+      ],
+      "failed_requests": []
+    },
+    {
+      "key": "/|desktop|light",
+      "path": "/",
+      "viewport": "desktop",
+      "theme": "light",
+      "url": "https://freesurfforecast.com/",
+      "viewport_size": {
+        "width": 1440,
+        "height": 900
+      },
+      "onboarding_dismissed": true,
+      "status": 200,
+      "ttfb_ms": 31,
+      "dcl_ms": 209,
+      "load_ms": 215,
+      "transfer_bytes": 134930,
+      "theme_applied": "light",
+      "title": "Surf Forecast for Surf City, North Carolina, NC | Free Surf Forecast",
+      "cls": 0.0008,
+      "cls_shifts": 3,
+      "cls_top_shifts": [
+        {
+          "value": 0.00038,
+          "start_ms": 218,
+          "phase": "load",
+          "source_count": 1,
+          "sources": [
+            {
+              "selector": "body > header.header-wrap > nav.header-toolbar > div.header-toolbar-right:nth-of-type(2)",
+              "previous_rect": {
+                "x": 1050,
+                "y": 39,
+                "w": 376,
+                "h": 22
+              },
+              "current_rect": {
+                "x": 978,
+                "y": 39,
+                "w": 448,
+                "h": 22
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.00035,
+          "start_ms": 637,
+          "phase": "load",
+          "source_count": 3,
+          "sources": [
+            {
+              "selector": "(detached)",
+              "previous_rect": {
+                "x": 1376,
+                "y": 610,
+                "w": 36,
+                "h": 44
+              },
+              "current_rect": {
+                "x": 1265,
+                "y": 610,
+                "w": 36,
+                "h": 44
+              }
+            },
+            {
+              "selector": "(detached)",
+              "previous_rect": {
+                "x": 1345,
+                "y": 610,
+                "w": 30,
+                "h": 44
+              },
+              "current_rect": {
+                "x": 1234,
+                "y": 610,
+                "w": 30,
+                "h": 44
+              }
+            },
+            {
+              "selector": "div#horizon-switch > button:nth-of-type(2)",
+              "previous_rect": {
+                "x": 1375,
+                "y": 616,
+                "w": 37,
+                "h": 16
+              },
+              "current_rect": {
+                "x": 1264,
+                "y": 616,
+                "w": 37,
+                "h": 16
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.00022,
+          "start_ms": 6062,
+          "phase": "scroll",
+          "source_count": 3,
+          "sources": [
+            {
+              "selector": "(detached)",
+              "previous_rect": {
+                "x": 1282,
+                "y": 705,
+                "w": 68,
+                "h": 45
+              },
+              "current_rect": {
+                "x": 1235,
+                "y": 705,
+                "w": 68,
+                "h": 45
+              }
+            },
+            {
+              "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2)",
+              "previous_rect": {
+                "x": 1358,
+                "y": 704,
+                "w": 79,
+                "h": 39
+              },
+              "current_rect": {
+                "x": 1310,
+                "y": 704,
+                "w": 127,
+                "h": 39
+              }
+            },
+            {
+              "selector": "div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(1) > div.basin-layer-menu > button.basin-layer-btn",
+              "previous_rect": {
+                "x": 1281,
+                "y": 710,
+                "w": 70,
+                "h": 19
+              },
+              "current_rect": {
+                "x": 1234,
+                "y": 710,
+                "w": 70,
+                "h": 19
+              }
+            }
+          ]
+        },
+        {
+          "value": 6e-05,
+          "start_ms": 197,
+          "phase": "load",
+          "source_count": 1,
+          "sources": [
+            {
+              "selector": "body > header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2)",
+              "previous_rect": {
+                "x": 1345,
+                "y": 7,
+                "w": 81,
+                "h": 17
+              },
+              "current_rect": {
+                "x": 1292,
+                "y": 7,
+                "w": 134,
+                "h": 17
+              }
+            }
+          ]
+        }
+      ],
+      "cls_shifts_dropped": 0,
+      "lcp_ms": 660,
+      "scroll": {
+        "scroll_height": 2552,
+        "steps": 4
+      },
+      "cls_after_scroll": 0.001,
+      "cls_shifts_after_scroll": 4,
+      "overflow": {
+        "scroll_width": 1440,
+        "inner_width": 1440,
+        "overflows": false,
+        "offenders": [
+          {
+            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions > button.panel-btn:nth-of-type(2)",
+            "right": 1446,
+            "width": 46,
+            "position": "static",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(3) > button.panel-btn",
+            "right": 1446,
+            "width": 46,
+            "position": "static",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2) > button.panel-btn",
+            "right": 1446,
+            "width": 46,
+            "position": "static",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(4)",
+            "right": 1609,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(6)",
+            "right": 1609,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div#buoy-map > div.leaflet-pane.leaflet-map-pane:nth-of-type(1) > div.leaflet-pane.leaflet-overlay-pane:nth-of-type(3) > svg",
+            "right": 1464,
+            "width": 431,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2) > button.panel-btn",
+            "right": 1446,
+            "width": 46,
+            "position": "static",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted:nth-of-type(1) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(14)",
+            "right": 1525,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted:nth-of-type(1) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(16)",
+            "right": 1525,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted:nth-of-type(1) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(18)",
+            "right": 1525,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer:nth-of-type(2) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(14)",
+            "right": 1525,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer:nth-of-type(2) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(16)",
+            "right": 1525,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer:nth-of-type(2) > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(18)",
+            "right": 1525,
+            "width": 256,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div#map-swell > div.leaflet-pane.leaflet-map-pane:nth-of-type(1) > div.leaflet-pane.leaflet-fieldBase-pane:nth-of-type(8) > img.leaflet-image-layer.leaflet-zoom-animated",
+            "right": 47582,
+            "width": 65536,
+            "position": "absolute",
+            "clipped_by_ancestor": true
+          },
+          {
+            "selector": "div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2) > button.panel-btn",
+            "right": 1446,
+            "width": 46,
+            "position": "static",
+            "clipped_by_ancestor": true
+          }
+        ],
+        "offender_count": 15,
+        "clipped_count": 15
+      },
+      "tiny_text": {
+        "count": 273,
+        "items": [
+          {
+            "selector": "span#header-clock",
+            "font_size": 11,
+            "text": "21:37:06"
+          },
+          {
+            "selector": "header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2) > span.header-version:nth-of-type(2)",
+            "font_size": 9,
+            "text": "v0.11.159"
+          },
+          {
+            "selector": "h1#location-name",
+            "font_size": 11,
+            "text": "Surf City, North Carolina"
+          },
+          {
+            "selector": "span#display-lat",
+            "font_size": 10,
+            "text": "34.43"
+          },
+          {
+            "selector": "nav.header-toolbar > div.header-toolbar-left:nth-of-type(1) > button.header-location-btn > span.header-coords",
+            "font_size": 10,
+            "text": ","
+          },
+          {
+            "selector": "span#display-lon",
+            "font_size": 10,
+            "text": "-77.55"
+          },
+          {
+            "selector": "span#skill-level-label",
+            "font_size": 10,
+            "text": "All Levels"
+          },
+          {
+            "selector": "button#panels-toggle-btn > span.btn-text:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Panels \u25be"
+          },
+          {
+            "selector": "button#alert-btn > span.btn-text:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Alerts"
+          },
+          {
+            "selector": "nav.header-toolbar > div.header-toolbar-right:nth-of-type(2) > button.header-btn.mobile-collapse:nth-of-type(2) > span.btn-text:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Share"
+          },
+          {
+            "selector": "span#units-toggle-label",
+            "font_size": 10,
+            "text": "ft"
+          },
+          {
+            "selector": "button#page-fullscreen-btn",
+            "font_size": 10,
+            "text": "\u26f6"
+          },
+          {
+            "selector": "section#forecast-hero > header.forecast-hero-header > h2",
+            "font_size": 11,
+            "text": "Next 6 Hours"
+          },
+          {
+            "selector": "span#forecast-hero-sub",
+            "font_size": 10,
+            "text": "Fri, Dec 25"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
+            "font_size": 11,
+            "text": "Now"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
+            "font_size": 10,
+            "text": "9s \u00b7 6mph"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
+            "font_size": 11,
+            "text": "6PM"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.meta:nth-of-type(3)",
+            "font_size": 10,
+            "text": "9s \u00b7 7mph"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.hour:nth-of-type(1)",
+            "font_size": 11,
+            "text": "7PM"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
+            "font_size": 10,
+            "text": "9s \u00b7 7mph"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
+            "font_size": 11,
+            "text": "8PM"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
+            "font_size": 10,
+            "text": "9s \u00b7 6mph"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
+            "font_size": 11,
+            "text": "9PM"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
+            "font_size": 10,
+            "text": "9s \u00b7 7mph"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
+            "font_size": 11,
+            "text": "10PM"
+          },
+          {
+            "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
+            "font_size": 10,
+            "text": "9s \u00b7 6mph"
+          },
+          {
+            "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
+            "font_size": 11,
+            "text": "Current Conditions"
+          },
+          {
+            "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-location:nth-of-type(2)",
+            "font_size": 9,
+            "text": "Surf City, North Carolina"
+          },
+          {
+            "selector": "span#data-staleness-badge",
+            "font_size": 9,
+            "text": "Live"
+          },
+          {
+            "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(1) > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wave Height"
+          },
+          {
+            "selector": "span#current_wave_height",
+            "font_size": 11,
+            "text": "6.9 ft"
+          },
+          {
+            "selector": "span#ctx_wave_height",
+            "font_size": 9,
+            "text": "Overhead \u2014 experienced surfers"
+          },
+          {
+            "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(2) > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wave Period"
+          },
+          {
+            "selector": "span#current_wave_period",
+            "font_size": 11,
+            "text": "9.1 s"
+          },
+          {
+            "selector": "span#ctx_wave_period",
+            "font_size": 9,
+            "text": "Medium swell \u2014 decent shape"
+          },
+          {
+            "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wave Direction"
+          },
+          {
+            "selector": "span#current_wave_direction",
+            "font_size": 11,
+            "text": "SE 145\u00b0"
+          },
+          {
+            "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wind"
+          },
+          {
+            "selector": "span#current_wind_speed",
+            "font_size": 11,
+            "text": "4 mph"
+          },
+          {
+            "selector": "span#current_wind_direction",
+            "font_size": 11,
+            "text": "W 269\u00b0"
           }
         ],
         "threshold_px": 12
@@ -2528,7 +2504,7 @@
         "low_count": 0
       },
       "screenshot": "shots/home-desktop-light.jpg",
-      "screenshot_bytes": 357923,
+      "screenshot_bytes": 357440,
       "console": {
         "warning": 2
       },
@@ -2557,18 +2533,18 @@
       "onboarding_dismissed": true,
       "status": 200,
       "networkidle_timeout": "Page.wait_for_load_state: Timeout 15000ms exceeded.",
-      "ttfb_ms": 129,
-      "dcl_ms": 379,
-      "load_ms": 384,
-      "transfer_bytes": 134909,
+      "ttfb_ms": 177,
+      "dcl_ms": 637,
+      "load_ms": 643,
+      "transfer_bytes": 140050,
       "theme_applied": "dark",
       "title": "Surf Forecast for Wrightsville Beach, NC | Free Surf Forecast",
       "cls": 0.0065,
       "cls_shifts": 1,
       "cls_top_shifts": [
         {
-          "value": 0.00651,
-          "start_ms": 2950,
+          "value": 0.00649,
+          "start_ms": 3529,
           "phase": "load",
           "source_count": 5,
           "sources": [
@@ -2636,7 +2612,7 @@
         },
         {
           "value": 0.0059,
-          "start_ms": 19553,
+          "start_ms": 19840,
           "phase": "scroll",
           "source_count": 5,
           "sources": [
@@ -2704,7 +2680,7 @@
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 2964,
+      "lcp_ms": 3544,
       "scroll": {
         "scroll_height": 3874,
         "steps": 7
@@ -2937,7 +2913,7 @@
         ]
       },
       "tiny_text": {
-        "count": 275,
+        "count": 271,
         "items": [
           {
             "selector": "h1#location-name",
@@ -2960,26 +2936,6 @@
             "text": "\u22ee"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -2987,7 +2943,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -2997,7 +2953,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 4mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -3017,7 +2973,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 11mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -3027,7 +2983,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 17mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -3037,7 +2993,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 15mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -3047,7 +3003,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 12mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div.grid-stack-item-content > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -3072,7 +3028,7 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "6.2 ft"
+            "text": "5.3 ft"
           },
           {
             "selector": "span#ctx_wave_height",
@@ -3087,12 +3043,12 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.4 s"
+            "text": "9.2 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
@@ -3102,7 +3058,7 @@
           {
             "selector": "span#current_wave_direction",
             "font_size": 11,
-            "text": "SE 143\u00b0"
+            "text": "SE 138\u00b0"
           },
           {
             "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
@@ -3112,17 +3068,17 @@
           {
             "selector": "span#current_wind_speed",
             "font_size": 11,
-            "text": "14 mph"
+            "text": "10 mph"
           },
           {
             "selector": "span#current_wind_direction",
             "font_size": 11,
-            "text": "SE 136\u00b0"
+            "text": "W 259\u00b0"
           },
           {
             "selector": "span#ctx_wind",
             "font_size": 9,
-            "text": "Onshore \u2014 choppy, disorganized"
+            "text": "Light offshore \u2014 clean faces"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5) > span.stat-label:nth-of-type(1)",
@@ -3132,12 +3088,32 @@
           {
             "selector": "span#current_air_temp",
             "font_size": 11,
-            "text": "64\u00b0F air"
+            "text": "42\u00b0F air"
           },
           {
             "selector": "span#current_water_temp",
             "font_size": 11,
-            "text": "58\u00b0F water"
+            "text": "57\u00b0F water"
+          },
+          {
+            "selector": "span#ctx_wetsuit",
+            "font_size": 9,
+            "text": "4/3 fullsuit + booties"
+          },
+          {
+            "selector": "li#tide-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Tides"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(1)",
+            "font_size": 9,
+            "text": "\u25bc -0.6ft 7:30p Dec 25"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(2)",
+            "font_size": 9,
+            "text": "\u25b2 3.9ft 1:15a Dec 26"
           }
         ],
         "threshold_px": 12
@@ -3172,7 +3148,7 @@
         "low_count": 0
       },
       "screenshot": "shots/forecast-wrightsville-beach-mobile-dark.jpg",
-      "screenshot_bytes": 404407,
+      "screenshot_bytes": 402596,
       "console": {
         "warning": 2
       },
@@ -3213,10 +3189,10 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 53,
-      "dcl_ms": 314,
-      "load_ms": 320,
-      "transfer_bytes": 134942,
+      "ttfb_ms": 23,
+      "dcl_ms": 161,
+      "load_ms": 167,
+      "transfer_bytes": 134948,
       "theme_applied": "light",
       "title": "Surf Forecast for Wrightsville Beach, NC | Free Surf Forecast",
       "cls": 0.0,
@@ -3224,7 +3200,7 @@
       "cls_top_shifts": [
         {
           "value": 0.0059,
-          "start_ms": 6423,
+          "start_ms": 6342,
           "phase": "scroll",
           "source_count": 5,
           "sources": [
@@ -3292,7 +3268,7 @@
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 796,
+      "lcp_ms": 632,
       "scroll": {
         "scroll_height": 3874,
         "steps": 7
@@ -3340,7 +3316,7 @@
             "clipped_by_ancestor": true
           },
           {
-            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted > div.leaflet-tile-container.leaflet-zoom-animated > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(2)",
+            "selector": "div.leaflet-pane.leaflet-tile-pane:nth-of-type(1) > div.leaflet-layer.basemap-muted > div.leaflet-tile-container.leaflet-zoom-animated:nth-of-type(2) > img.leaflet-tile.leaflet-tile-loaded:nth-of-type(2)",
             "right": 588,
             "width": 256,
             "position": "absolute",
@@ -3525,7 +3501,7 @@
         ]
       },
       "tiny_text": {
-        "count": 275,
+        "count": 271,
         "items": [
           {
             "selector": "h1#location-name",
@@ -3548,26 +3524,6 @@
             "text": "\u22ee"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -3575,7 +3531,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -3585,7 +3541,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 4mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -3605,7 +3561,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 11mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -3615,7 +3571,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 17mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -3625,7 +3581,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 15mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -3635,7 +3591,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 12mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div.grid-stack-item-content > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -3660,7 +3616,7 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "6.2 ft"
+            "text": "5.3 ft"
           },
           {
             "selector": "span#ctx_wave_height",
@@ -3675,12 +3631,12 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.4 s"
+            "text": "9.2 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
@@ -3690,7 +3646,7 @@
           {
             "selector": "span#current_wave_direction",
             "font_size": 11,
-            "text": "SE 143\u00b0"
+            "text": "SE 138\u00b0"
           },
           {
             "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
@@ -3700,17 +3656,17 @@
           {
             "selector": "span#current_wind_speed",
             "font_size": 11,
-            "text": "14 mph"
+            "text": "10 mph"
           },
           {
             "selector": "span#current_wind_direction",
             "font_size": 11,
-            "text": "SE 136\u00b0"
+            "text": "W 259\u00b0"
           },
           {
             "selector": "span#ctx_wind",
             "font_size": 9,
-            "text": "Onshore \u2014 choppy, disorganized"
+            "text": "Light offshore \u2014 clean faces"
           },
           {
             "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5) > span.stat-label:nth-of-type(1)",
@@ -3720,12 +3676,32 @@
           {
             "selector": "span#current_air_temp",
             "font_size": 11,
-            "text": "64\u00b0F air"
+            "text": "42\u00b0F air"
           },
           {
             "selector": "span#current_water_temp",
             "font_size": 11,
-            "text": "58\u00b0F water"
+            "text": "57\u00b0F water"
+          },
+          {
+            "selector": "span#ctx_wetsuit",
+            "font_size": 9,
+            "text": "4/3 fullsuit + booties"
+          },
+          {
+            "selector": "li#tide-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Tides"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(1)",
+            "font_size": 9,
+            "text": "\u25bc -0.6ft 7:30p Dec 25"
+          },
+          {
+            "selector": "span#ctx_tides > span:nth-of-type(2)",
+            "font_size": 9,
+            "text": "\u25b2 3.9ft 1:15a Dec 26"
           }
         ],
         "threshold_px": 12
@@ -3760,7 +3736,7 @@
         "low_count": 0
       },
       "screenshot": "shots/forecast-wrightsville-beach-mobile-light.jpg",
-      "screenshot_bytes": 437548,
+      "screenshot_bytes": 435236,
       "console": {
         "warning": 2
       },
@@ -3788,18 +3764,18 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 40,
-      "dcl_ms": 320,
-      "load_ms": 325,
-      "transfer_bytes": 134942,
+      "ttfb_ms": 30,
+      "dcl_ms": 190,
+      "load_ms": 196,
+      "transfer_bytes": 134948,
       "theme_applied": "dark",
       "title": "Surf Forecast for Wrightsville Beach, NC | Free Surf Forecast",
       "cls": 0.0058,
       "cls_shifts": 3,
       "cls_top_shifts": [
         {
-          "value": 0.00532,
-          "start_ms": 781,
+          "value": 0.00531,
+          "start_ms": 612,
           "phase": "load",
           "source_count": 5,
           "sources": [
@@ -3807,13 +3783,13 @@
               "selector": "li#tide-stat-item",
               "previous_rect": {
                 "x": 240,
-                "y": 500,
+                "y": 501,
                 "w": 229,
                 "h": 93
               },
               "current_rect": {
                 "x": 240,
-                "y": 507,
+                "y": 508,
                 "w": 229,
                 "h": 86
               }
@@ -3822,13 +3798,13 @@
               "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5)",
               "previous_rect": {
                 "x": 11,
-                "y": 500,
+                "y": 501,
                 "w": 229,
                 "h": 93
               },
               "current_rect": {
                 "x": 11,
-                "y": 507,
+                "y": 508,
                 "w": 229,
                 "h": 86
               }
@@ -3837,13 +3813,13 @@
               "selector": "li#wind-stat-item",
               "previous_rect": {
                 "x": 240,
-                "y": 433,
+                "y": 435,
                 "w": 229,
                 "h": 67
               },
               "current_rect": {
                 "x": 240,
-                "y": 437,
+                "y": 438,
                 "w": 229,
                 "h": 70
               }
@@ -3852,13 +3828,13 @@
               "selector": "li#wave-dir-stat-item",
               "previous_rect": {
                 "x": 11,
-                "y": 433,
+                "y": 435,
                 "w": 229,
                 "h": 67
               },
               "current_rect": {
                 "x": 11,
-                "y": 437,
+                "y": 438,
                 "w": 229,
                 "h": 70
               }
@@ -3867,7 +3843,7 @@
         },
         {
           "value": 0.00038,
-          "start_ms": 327,
+          "start_ms": 197,
           "phase": "load",
           "source_count": 1,
           "sources": [
@@ -3890,7 +3866,7 @@
         },
         {
           "value": 0.00022,
-          "start_ms": 6211,
+          "start_ms": 6135,
           "phase": "scroll",
           "source_count": 3,
           "sources": [
@@ -3898,13 +3874,13 @@
               "selector": "(detached)",
               "previous_rect": {
                 "x": 1282,
-                "y": 703,
+                "y": 705,
                 "w": 68,
                 "h": 45
               },
               "current_rect": {
                 "x": 1235,
-                "y": 703,
+                "y": 705,
                 "w": 68,
                 "h": 45
               }
@@ -3913,13 +3889,13 @@
               "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2)",
               "previous_rect": {
                 "x": 1358,
-                "y": 702,
+                "y": 704,
                 "w": 79,
                 "h": 39
               },
               "current_rect": {
                 "x": 1310,
-                "y": 702,
+                "y": 704,
                 "w": 127,
                 "h": 39
               }
@@ -3928,13 +3904,13 @@
               "selector": "div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(1) > div.basin-layer-menu > button.basin-layer-btn",
               "previous_rect": {
                 "x": 1281,
-                "y": 708,
+                "y": 710,
                 "w": 70,
                 "h": 19
               },
               "current_rect": {
                 "x": 1234,
-                "y": 708,
+                "y": 710,
                 "w": 70,
                 "h": 19
               }
@@ -3943,7 +3919,7 @@
         },
         {
           "value": 6e-05,
-          "start_ms": 309,
+          "start_ms": 178,
           "phase": "load",
           "source_count": 1,
           "sources": [
@@ -3966,9 +3942,9 @@
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 800,
+      "lcp_ms": 632,
       "scroll": {
-        "scroll_height": 2551,
+        "scroll_height": 2552,
         "steps": 4
       },
       "cls_after_scroll": 0.006,
@@ -4088,17 +4064,17 @@
         "clipped_count": 15
       },
       "tiny_text": {
-        "count": 276,
+        "count": 272,
         "items": [
           {
             "selector": "span#header-clock",
             "font_size": 11,
-            "text": "21:33:20"
+            "text": "21:38:09"
           },
           {
             "selector": "header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2) > span.header-version:nth-of-type(2)",
             "font_size": 9,
-            "text": "v0.11.158"
+            "text": "v0.11.159"
           },
           {
             "selector": "h1#location-name",
@@ -4151,26 +4127,6 @@
             "text": "\u26f6"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -4178,7 +4134,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -4188,7 +4144,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 4mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -4208,7 +4164,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 11mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -4218,7 +4174,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 17mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -4228,7 +4184,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 15mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -4238,7 +4194,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 12mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -4263,7 +4219,7 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "6.2 ft"
+            "text": "5.3 ft"
           },
           {
             "selector": "span#ctx_wave_height",
@@ -4278,17 +4234,37 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.4 s"
+            "text": "9.2 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
             "font_size": 10,
             "text": "Wave Direction"
+          },
+          {
+            "selector": "span#current_wave_direction",
+            "font_size": 11,
+            "text": "SE 138\u00b0"
+          },
+          {
+            "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wind"
+          },
+          {
+            "selector": "span#current_wind_speed",
+            "font_size": 11,
+            "text": "10 mph"
+          },
+          {
+            "selector": "span#current_wind_direction",
+            "font_size": 11,
+            "text": "W 259\u00b0"
           }
         ],
         "threshold_px": 12
@@ -4323,7 +4299,7 @@
         "low_count": 0
       },
       "screenshot": "shots/forecast-wrightsville-beach-desktop-dark.jpg",
-      "screenshot_bytes": 330173,
+      "screenshot_bytes": 327156,
       "console": {
         "warning": 2
       },
@@ -4351,18 +4327,18 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 40,
-      "dcl_ms": 328,
-      "load_ms": 333,
-      "transfer_bytes": 134942,
+      "ttfb_ms": 26,
+      "dcl_ms": 175,
+      "load_ms": 180,
+      "transfer_bytes": 134948,
       "theme_applied": "light",
       "title": "Surf Forecast for Wrightsville Beach, NC | Free Surf Forecast",
-      "cls": 0.0009,
+      "cls": 0.0011,
       "cls_shifts": 4,
       "cls_top_shifts": [
         {
           "value": 0.00038,
-          "start_ms": 334,
+          "start_ms": 181,
           "phase": "load",
           "source_count": 1,
           "sources": [
@@ -4385,7 +4361,7 @@
         },
         {
           "value": 0.00035,
-          "start_ms": 680,
+          "start_ms": 452,
           "phase": "load",
           "source_count": 3,
           "sources": [
@@ -4393,13 +4369,13 @@
               "selector": "(detached)",
               "previous_rect": {
                 "x": 1376,
-                "y": 608,
+                "y": 610,
                 "w": 36,
                 "h": 44
               },
               "current_rect": {
                 "x": 1265,
-                "y": 608,
+                "y": 610,
                 "w": 36,
                 "h": 44
               }
@@ -4408,13 +4384,13 @@
               "selector": "(detached)",
               "previous_rect": {
                 "x": 1345,
-                "y": 608,
+                "y": 610,
                 "w": 30,
                 "h": 44
               },
               "current_rect": {
                 "x": 1234,
-                "y": 608,
+                "y": 610,
                 "w": 30,
                 "h": 44
               }
@@ -4423,13 +4399,13 @@
               "selector": "div#horizon-switch > button:nth-of-type(2)",
               "previous_rect": {
                 "x": 1375,
-                "y": 614,
+                "y": 616,
                 "w": 37,
                 "h": 16
               },
               "current_rect": {
                 "x": 1264,
-                "y": 614,
+                "y": 616,
                 "w": 37,
                 "h": 16
               }
@@ -4437,8 +4413,61 @@
           ]
         },
         {
+          "value": 0.00033,
+          "start_ms": 672,
+          "phase": "load",
+          "source_count": 3,
+          "sources": [
+            {
+              "selector": "ul#current-conditions-stats > li.stat-item:nth-of-type(5)",
+              "previous_rect": {
+                "x": 11,
+                "y": 520,
+                "w": 229,
+                "h": 75
+              },
+              "current_rect": {
+                "x": 11,
+                "y": 508,
+                "w": 229,
+                "h": 86
+              }
+            },
+            {
+              "selector": "li#wind-stat-item",
+              "previous_rect": {
+                "x": 240,
+                "y": 444,
+                "w": 229,
+                "h": 76
+              },
+              "current_rect": {
+                "x": 240,
+                "y": 438,
+                "w": 229,
+                "h": 70
+              }
+            },
+            {
+              "selector": "li#wave-dir-stat-item",
+              "previous_rect": {
+                "x": 11,
+                "y": 444,
+                "w": 229,
+                "h": 76
+              },
+              "current_rect": {
+                "x": 11,
+                "y": 438,
+                "w": 229,
+                "h": 70
+              }
+            }
+          ]
+        },
+        {
           "value": 0.00022,
-          "start_ms": 6370,
+          "start_ms": 6072,
           "phase": "scroll",
           "source_count": 3,
           "sources": [
@@ -4446,13 +4475,13 @@
               "selector": "(detached)",
               "previous_rect": {
                 "x": 1282,
-                "y": 703,
+                "y": 705,
                 "w": 68,
                 "h": 45
               },
               "current_rect": {
                 "x": 1235,
-                "y": 703,
+                "y": 705,
                 "w": 68,
                 "h": 45
               }
@@ -4461,13 +4490,13 @@
               "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(2)",
               "previous_rect": {
                 "x": 1358,
-                "y": 702,
+                "y": 704,
                 "w": 79,
                 "h": 39
               },
               "current_rect": {
                 "x": 1310,
-                "y": 702,
+                "y": 704,
                 "w": 127,
                 "h": 39
               }
@@ -4476,60 +4505,22 @@
               "selector": "div.panel-header:nth-of-type(1) > div.panel-header-actions:nth-of-type(1) > div.basin-layer-menu > button.basin-layer-btn",
               "previous_rect": {
                 "x": 1281,
-                "y": 708,
+                "y": 710,
                 "w": 70,
                 "h": 19
               },
               "current_rect": {
                 "x": 1234,
-                "y": 708,
+                "y": 710,
                 "w": 70,
                 "h": 19
-              }
-            }
-          ]
-        },
-        {
-          "value": 7e-05,
-          "start_ms": 844,
-          "phase": "load",
-          "source_count": 2,
-          "sources": [
-            {
-              "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions",
-              "previous_rect": {
-                "x": 861,
-                "y": 327,
-                "w": 96,
-                "h": 39
-              },
-              "current_rect": {
-                "x": 878,
-                "y": 327,
-                "w": 79,
-                "h": 39
-              }
-            },
-            {
-              "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > div.panel-header-actions",
-              "previous_rect": {
-                "x": 1341,
-                "y": 327,
-                "w": 96,
-                "h": 39
-              },
-              "current_rect": {
-                "x": 1358,
-                "y": 327,
-                "w": 79,
-                "h": 39
               }
             }
           ]
         },
         {
           "value": 6e-05,
-          "start_ms": 318,
+          "start_ms": 164,
           "phase": "load",
           "source_count": 1,
           "sources": [
@@ -4552,12 +4543,12 @@
         }
       ],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 700,
+      "lcp_ms": 688,
       "scroll": {
-        "scroll_height": 2551,
+        "scroll_height": 2552,
         "steps": 4
       },
-      "cls_after_scroll": 0.0011,
+      "cls_after_scroll": 0.0013,
       "cls_shifts_after_scroll": 5,
       "overflow": {
         "scroll_width": 1440,
@@ -4674,17 +4665,17 @@
         "clipped_count": 15
       },
       "tiny_text": {
-        "count": 276,
+        "count": 272,
         "items": [
           {
             "selector": "span#header-clock",
             "font_size": 11,
-            "text": "21:33:38"
+            "text": "21:38:25"
           },
           {
             "selector": "header.header-wrap > div.header-brand > div.header-brand-right:nth-of-type(2) > span.header-version:nth-of-type(2)",
             "font_size": 9,
-            "text": "v0.11.158"
+            "text": "v0.11.159"
           },
           {
             "selector": "h1#location-name",
@@ -4737,26 +4728,6 @@
             "text": "\u26f6"
           },
           {
-            "selector": "body > main > nav.browse-cta > span.browse-cta-label",
-            "font_size": 11,
-            "text": "Explore:"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(1)",
-            "font_size": 11,
-            "text": "All 145 spots \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(2)",
-            "font_size": 11,
-            "text": "Browse by region \u00bb"
-          },
-          {
-            "selector": "body > main > nav.browse-cta > a:nth-of-type(3)",
-            "font_size": 11,
-            "text": "Surf forecast guides \u00bb"
-          },
-          {
             "selector": "section#forecast-hero > header.forecast-hero-header > h2",
             "font_size": 11,
             "text": "Next 6 Hours"
@@ -4764,7 +4735,7 @@
           {
             "selector": "span#forecast-hero-sub",
             "font_size": 10,
-            "text": "Thu, Dec 24"
+            "text": "Fri, Dec 25"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.hour:nth-of-type(1)",
@@ -4774,7 +4745,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(1) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 4mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(2) > div.hour:nth-of-type(1)",
@@ -4794,7 +4765,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(3) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 11mph"
+            "text": "9s \u00b7 8mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.hour:nth-of-type(1)",
@@ -4804,7 +4775,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(4) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 17mph"
+            "text": "9s \u00b7 6mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.hour:nth-of-type(1)",
@@ -4814,7 +4785,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(5) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 15mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.hour:nth-of-type(1)",
@@ -4824,7 +4795,7 @@
           {
             "selector": "div#forecast-hero-rows > div.forecast-hero-row:nth-of-type(6) > div.meta:nth-of-type(3)",
             "font_size": 10,
-            "text": "9s \u00b7 12mph"
+            "text": "9s \u00b7 7mph"
           },
           {
             "selector": "div.grid-stack-item-content:nth-of-type(1) > div.panel > div.panel-header:nth-of-type(1) > span.panel-title:nth-of-type(1)",
@@ -4849,7 +4820,7 @@
           {
             "selector": "span#current_wave_height",
             "font_size": 11,
-            "text": "6.2 ft"
+            "text": "5.3 ft"
           },
           {
             "selector": "span#ctx_wave_height",
@@ -4864,17 +4835,37 @@
           {
             "selector": "span#current_wave_period",
             "font_size": 11,
-            "text": "7.4 s"
+            "text": "9.2 s"
           },
           {
             "selector": "span#ctx_wave_period",
             "font_size": 9,
-            "text": "Wind swell \u2014 moderate energy"
+            "text": "Medium swell \u2014 decent shape"
           },
           {
             "selector": "li#wave-dir-stat-item > span.stat-label:nth-of-type(1)",
             "font_size": 10,
             "text": "Wave Direction"
+          },
+          {
+            "selector": "span#current_wave_direction",
+            "font_size": 11,
+            "text": "SE 138\u00b0"
+          },
+          {
+            "selector": "li#wind-stat-item > span.stat-label:nth-of-type(1)",
+            "font_size": 10,
+            "text": "Wind"
+          },
+          {
+            "selector": "span#current_wind_speed",
+            "font_size": 11,
+            "text": "10 mph"
+          },
+          {
+            "selector": "span#current_wind_direction",
+            "font_size": 11,
+            "text": "W 259\u00b0"
           }
         ],
         "threshold_px": 12
@@ -4909,7 +4900,7 @@
         "low_count": 0
       },
       "screenshot": "shots/forecast-wrightsville-beach-desktop-light.jpg",
-      "screenshot_bytes": 358899,
+      "screenshot_bytes": 354152,
       "console": {
         "warning": 2
       },
@@ -4923,7 +4914,38 @@
           "text": "No available adapters."
         }
       ],
-      "failed_requests": []
+      "failed_requests": [
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/203/145",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/203/144",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/203/146",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/204/144",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/9/204/146",
+          "status": "failed",
+          "reason": "net::ERR_ABORTED",
+          "first_party": false
+        }
+      ]
     },
     {
       "key": "/locations|mobile|dark",
@@ -4937,17 +4959,17 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 117,
-      "dcl_ms": 186,
-      "load_ms": 190,
-      "transfer_bytes": 6743,
+      "ttfb_ms": 212,
+      "dcl_ms": 261,
+      "load_ms": 261,
+      "transfer_bytes": 7076,
       "theme_applied": "dark",
       "title": "Surf Forecast Locations | Free Surf Forecast",
       "cls": 0.0,
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 208,
+      "lcp_ms": 260,
       "scroll": {
         "scroll_height": 9222,
         "steps": 15
@@ -5054,9 +5076,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 35,
-      "dcl_ms": 102,
-      "load_ms": 105,
+      "ttfb_ms": 18,
+      "dcl_ms": 43,
+      "load_ms": 46,
       "transfer_bytes": 6743,
       "theme_applied": "light",
       "title": "Surf Forecast Locations | Free Surf Forecast",
@@ -5064,7 +5086,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 120,
+      "lcp_ms": 64,
       "scroll": {
         "scroll_height": 9222,
         "steps": 15
@@ -5171,9 +5193,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 45,
-      "dcl_ms": 123,
-      "load_ms": 123,
+      "ttfb_ms": 16,
+      "dcl_ms": 40,
+      "load_ms": 44,
       "transfer_bytes": 6743,
       "theme_applied": "dark",
       "title": "Surf Forecast Locations | Free Surf Forecast",
@@ -5181,7 +5203,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 136,
+      "lcp_ms": 68,
       "scroll": {
         "scroll_height": 3712,
         "steps": 6
@@ -5283,9 +5305,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 38,
-      "dcl_ms": 119,
-      "load_ms": 119,
+      "ttfb_ms": 25,
+      "dcl_ms": 49,
+      "load_ms": 52,
       "transfer_bytes": 6743,
       "theme_applied": "light",
       "title": "Surf Forecast Locations | Free Surf Forecast",
@@ -5293,7 +5315,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 132,
+      "lcp_ms": 72,
       "scroll": {
         "scroll_height": 3712,
         "steps": 6
@@ -5395,17 +5417,17 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 152,
-      "dcl_ms": 228,
-      "load_ms": 228,
-      "transfer_bytes": 6517,
+      "ttfb_ms": 170,
+      "dcl_ms": 206,
+      "load_ms": 207,
+      "transfer_bytes": 6573,
       "theme_applied": "dark",
       "title": "Forecast Accuracy Report | Free Surf Forecast",
       "cls": 0.0,
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 236,
+      "lcp_ms": 228,
       "scroll": {
         "scroll_height": 3581,
         "steps": 6
@@ -5703,7 +5725,7 @@
         "low_count": 0
       },
       "screenshot": "shots/accuracy-mobile-dark.jpg",
-      "screenshot_bytes": 403039,
+      "screenshot_bytes": 402972,
       "console": {},
       "console_samples": [],
       "failed_requests": []
@@ -5720,17 +5742,17 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 47,
-      "dcl_ms": 112,
-      "load_ms": 123,
-      "transfer_bytes": 6473,
+      "ttfb_ms": 23,
+      "dcl_ms": 46,
+      "load_ms": 47,
+      "transfer_bytes": 6526,
       "theme_applied": "light",
       "title": "Forecast Accuracy Report | Free Surf Forecast",
       "cls": 0.0,
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 132,
+      "lcp_ms": 68,
       "scroll": {
         "scroll_height": 3581,
         "steps": 6
@@ -6028,7 +6050,7 @@
         "low_count": 0
       },
       "screenshot": "shots/accuracy-mobile-light.jpg",
-      "screenshot_bytes": 444751,
+      "screenshot_bytes": 444711,
       "console": {},
       "console_samples": [],
       "failed_requests": []
@@ -6045,17 +6067,17 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 32,
-      "dcl_ms": 98,
-      "load_ms": 100,
-      "transfer_bytes": 6473,
+      "ttfb_ms": 21,
+      "dcl_ms": 44,
+      "load_ms": 46,
+      "transfer_bytes": 6526,
       "theme_applied": "dark",
       "title": "Forecast Accuracy Report | Free Surf Forecast",
       "cls": 0.0,
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 124,
+      "lcp_ms": 72,
       "scroll": {
         "scroll_height": 2815,
         "steps": 5
@@ -6135,7 +6157,7 @@
         "low_count": 0
       },
       "screenshot": "shots/accuracy-desktop-dark.jpg",
-      "screenshot_bytes": 240733,
+      "screenshot_bytes": 240211,
       "console": {},
       "console_samples": [],
       "failed_requests": []
@@ -6152,17 +6174,17 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 42,
-      "dcl_ms": 104,
-      "load_ms": 105,
-      "transfer_bytes": 6473,
+      "ttfb_ms": 17,
+      "dcl_ms": 39,
+      "load_ms": 40,
+      "transfer_bytes": 6526,
       "theme_applied": "light",
       "title": "Forecast Accuracy Report | Free Surf Forecast",
       "cls": 0.0,
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 132,
+      "lcp_ms": 68,
       "scroll": {
         "scroll_height": 2815,
         "steps": 5
@@ -6242,7 +6264,7 @@
         "low_count": 0
       },
       "screenshot": "shots/accuracy-desktop-light.jpg",
-      "screenshot_bytes": 270852,
+      "screenshot_bytes": 270138,
       "console": {},
       "console_samples": [],
       "failed_requests": []
@@ -6259,17 +6281,17 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 159,
-      "dcl_ms": 224,
-      "load_ms": 231,
-      "transfer_bytes": 6086,
+      "ttfb_ms": 129,
+      "dcl_ms": 160,
+      "load_ms": 160,
+      "transfer_bytes": 6168,
       "theme_applied": "dark",
       "title": "Surf Forecast FAQ | Free Surf Forecast",
       "cls": 0.0,
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 240,
+      "lcp_ms": 172,
       "scroll": {
         "scroll_height": 1830,
         "steps": 3
@@ -6384,9 +6406,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 34,
-      "dcl_ms": 101,
-      "load_ms": 102,
+      "ttfb_ms": 15,
+      "dcl_ms": 36,
+      "load_ms": 37,
       "transfer_bytes": 6086,
       "theme_applied": "light",
       "title": "Surf Forecast FAQ | Free Surf Forecast",
@@ -6394,7 +6416,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 116,
+      "lcp_ms": 52,
       "scroll": {
         "scroll_height": 1830,
         "steps": 3
@@ -6509,9 +6531,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 42,
-      "dcl_ms": 158,
-      "load_ms": 165,
+      "ttfb_ms": 30,
+      "dcl_ms": 79,
+      "load_ms": 81,
       "transfer_bytes": 6086,
       "theme_applied": "dark",
       "title": "Surf Forecast FAQ | Free Surf Forecast",
@@ -6519,7 +6541,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 180,
+      "lcp_ms": 104,
       "scroll": {
         "scroll_height": 1463,
         "steps": 3
@@ -6586,9 +6608,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 44,
-      "dcl_ms": 109,
-      "load_ms": 110,
+      "ttfb_ms": 23,
+      "dcl_ms": 45,
+      "load_ms": 46,
       "transfer_bytes": 6086,
       "theme_applied": "light",
       "title": "Surf Forecast FAQ | Free Surf Forecast",
@@ -6596,7 +6618,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 132,
+      "lcp_ms": 68,
       "scroll": {
         "scroll_height": 1463,
         "steps": 3
@@ -6663,9 +6685,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 149,
-      "dcl_ms": 223,
-      "load_ms": 223,
+      "ttfb_ms": 129,
+      "dcl_ms": 161,
+      "load_ms": 161,
       "transfer_bytes": 5692,
       "theme_applied": "dark",
       "title": "About | Free Surf Forecast",
@@ -6673,7 +6695,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 232,
+      "lcp_ms": 168,
       "scroll": {
         "scroll_height": 2254,
         "steps": 4
@@ -6787,9 +6809,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 40,
-      "dcl_ms": 112,
-      "load_ms": 112,
+      "ttfb_ms": 37,
+      "dcl_ms": 70,
+      "load_ms": 70,
       "transfer_bytes": 5692,
       "theme_applied": "light",
       "title": "About | Free Surf Forecast",
@@ -6797,7 +6819,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 120,
+      "lcp_ms": 76,
       "scroll": {
         "scroll_height": 2254,
         "steps": 4
@@ -6911,9 +6933,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 47,
-      "dcl_ms": 114,
-      "load_ms": 115,
+      "ttfb_ms": 18,
+      "dcl_ms": 49,
+      "load_ms": 51,
       "transfer_bytes": 5692,
       "theme_applied": "dark",
       "title": "About | Free Surf Forecast",
@@ -6921,7 +6943,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 136,
+      "lcp_ms": 80,
       "scroll": {
         "scroll_height": 1473,
         "steps": 3
@@ -6997,9 +7019,9 @@
       },
       "onboarding_dismissed": true,
       "status": 200,
-      "ttfb_ms": 47,
-      "dcl_ms": 114,
-      "load_ms": 114,
+      "ttfb_ms": 24,
+      "dcl_ms": 53,
+      "load_ms": 53,
       "transfer_bytes": 5692,
       "theme_applied": "light",
       "title": "About | Free Surf Forecast",
@@ -7007,7 +7029,7 @@
       "cls_shifts": 0,
       "cls_top_shifts": [],
       "cls_shifts_dropped": 0,
-      "lcp_ms": 136,
+      "lcp_ms": 68,
       "scroll": {
         "scroll_height": 1473,
         "steps": 3
