@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-24T10:41:43Z",
+  "generated": "2026-12-25T10:48:45Z",
   "ci": {
     "workflows": {
       "forecast-verification.yml": {
         "latest_status": "completed",
-        "latest_conclusion": "failure",
-        "latest_at": "2026-12-24T09:25:29Z",
+        "latest_conclusion": "success",
+        "latest_at": "2026-12-25T09:31:15Z",
         "recent_failures": 1,
         "recent_checked": 5,
-        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51555191425"
+        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51763414391"
       },
       "social-post.yml": {
         "latest_status": "completed",
         "latest_conclusion": "success",
-        "latest_at": "2026-12-23T21:15:58Z",
+        "latest_at": "2026-12-24T21:14:55Z",
         "recent_failures": 0,
         "recent_checked": 5,
-        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51439936424"
+        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51668220434"
       },
       "social-highlight-post.yml": {
         "latest_status": "completed",
         "latest_conclusion": "success",
-        "latest_at": "2026-12-24T02:21:51Z",
+        "latest_at": "2026-12-25T02:21:21Z",
         "recent_failures": 0,
         "recent_checked": 5,
-        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51490731794"
+        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51708625844"
       },
       "social-accuracy-post.yml": {
         "latest_status": "completed",
@@ -37,10 +37,10 @@
       "seo-tests.yml": {
         "latest_status": "completed",
         "latest_conclusion": "success",
-        "latest_at": "2026-12-24T07:17:11Z",
+        "latest_at": "2026-12-25T07:16:03Z",
         "recent_failures": 0,
         "recent_checked": 5,
-        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51534372516"
+        "url": "https://github.com/ajkammerer93/surf_dash/actions/runs/51745909354"
       },
       "youtube-cam-scan.yml": {
         "latest_status": "completed",
@@ -60,82 +60,98 @@
       }
     },
     "failing": [
-      "forecast-verification.yml",
       "instagram-token-refresh.yml"
     ]
   },
   "site": {
     "pages": {
       "/": {
-        "status": 530,
-        "ms": 91,
-        "bytes": 7652
+        "status": 200,
+        "ms": 397,
+        "bytes": 597568
       },
       "/locations": {
-        "status": 530,
-        "ms": 49,
-        "bytes": 7652
+        "status": 200,
+        "ms": 115,
+        "bytes": 29852
       },
       "/accuracy": {
-        "status": 530,
-        "ms": 47,
-        "bytes": 7652
+        "status": 200,
+        "ms": 107,
+        "bytes": 37633
       },
       "/faq": {
-        "status": 530,
-        "ms": 47,
-        "bytes": 7652
+        "status": 200,
+        "ms": 106,
+        "bytes": 23655
       },
       "/compare/surfline": {
-        "status": 530,
-        "ms": 42,
-        "bytes": 7652
+        "status": 200,
+        "ms": 102,
+        "bytes": 20195
       },
       "/forecast/wrightsville-beach": {
-        "status": 530,
-        "ms": 49,
-        "bytes": 7652
+        "status": 200,
+        "ms": 306,
+        "bytes": 597554
       },
       "/regions/great-lakes": {
-        "status": 530,
-        "ms": 44,
-        "bytes": 7652
+        "status": 200,
+        "ms": 118,
+        "bytes": 15133
       },
       "/ig": {
-        "status": 530,
-        "ms": 38,
-        "bytes": 7652
+        "status": 200,
+        "ms": 373,
+        "bytes": 597568
       }
     },
-    "problems": [
-      "/ returned 530",
-      "/locations returned 530",
-      "/accuracy returned 530",
-      "/faq returned 530",
-      "/compare/surfline returned 530",
-      "/forecast/wrightsville-beach returned 530",
-      "/regions/great-lakes returned 530",
-      "/ig returned 530"
-    ],
+    "problems": [],
     "sitemap": {
-      "status": 530,
-      "urls": 0,
+      "status": 200,
+      "urls": 179,
       "has_query_params": false
     },
     "verification": {
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "n_pairs": 25201,
+      "mae_m": 0.293,
+      "stations": 20,
+      "age_hours": 10.0
     },
     "upstreams": {
-      "error": "HTTP 530"
+      "breakers": {},
+      "checked_at": "2026-12-25T10:48:54.076084+00:00",
+      "erddap-coastwatch-gfs": {
+        "redirects_to": "pae-paha.pacioos.hawaii.edu",
+        "seconds": 0.64,
+        "status": 302
+      },
+      "erddap-pacioos-ww3": {
+        "seconds": 2.14,
+        "status": 200
+      },
+      "erddap-upwell-ww3": {
+        "redirects_to": "pae-paha.pacioos.hawaii.edu",
+        "seconds": 0.62,
+        "status": 302
+      },
+      "open-meteo-marine": {
+        "seconds": 0.6,
+        "status": 200
+      },
+      "open-meteo-weather": {
+        "seconds": 0.23,
+        "status": 200
+      }
     }
   },
   "search_console": {
     "property": "sc-domain:freesurfforecast.com",
     "totals_28d": {
-      "clicks": 37,
-      "impressions": 3904,
-      "ctr": 0.0095,
-      "position": 15.31
+      "clicks": 33,
+      "impressions": 3835,
+      "ctr": 0.0086,
+      "position": 15.45
     },
     "top_queries": [
       {
@@ -157,34 +173,22 @@
         "position": 13
       },
       {
-        "query": "free surf forecast",
-        "clicks": 1,
-        "impressions": 18,
-        "position": 11.6
-      },
-      {
         "query": "puerto rico surf report",
         "clicks": 1,
-        "impressions": 17,
-        "position": 9.2
+        "impressions": 16,
+        "position": 9.4
       },
       {
         "query": "surf forecast puerto rico",
         "clicks": 1,
-        "impressions": 19,
-        "position": 11
+        "impressions": 17,
+        "position": 10.9
       },
       {
         "query": "surf forecast surf city nc",
         "clicks": 1,
         "impressions": 18,
         "position": 10.8
-      },
-      {
-        "query": "yes",
-        "clicks": 1,
-        "impressions": 1,
-        "position": 8
       },
       {
         "query": "10 day forecast surf city nc",
@@ -249,8 +253,8 @@
       {
         "query": "beach waves near me",
         "clicks": 0,
-        "impressions": 3,
-        "position": 35
+        "impressions": 4,
+        "position": 33.5
       },
       {
         "query": "best tide for surfing",
@@ -267,8 +271,8 @@
       {
         "query": "c street surfline",
         "clicks": 0,
-        "impressions": 1,
-        "position": 49
+        "impressions": 2,
+        "position": 49.5
       },
       {
         "query": "carolina beach nc surf report",
@@ -303,8 +307,8 @@
       {
         "query": "carolina waves",
         "clicks": 0,
-        "impressions": 2,
-        "position": 45
+        "impressions": 1,
+        "position": 40
       },
       {
         "query": "cfl surf report",
@@ -363,8 +367,8 @@
       {
         "query": "cocoa beach surf report",
         "clicks": 0,
-        "impressions": 6,
-        "position": 40
+        "impressions": 7,
+        "position": 41.6
       },
       {
         "query": "cocoa beach surf report today",
@@ -457,6 +461,12 @@
         "position": 44
       },
       {
+        "query": "duck nc surf report",
+        "clicks": 0,
+        "impressions": 1,
+        "position": 43
+      },
+      {
         "query": "ei live surf",
         "clicks": 0,
         "impressions": 2,
@@ -477,8 +487,8 @@
       {
         "query": "emerald isle nc surf report",
         "clicks": 0,
-        "impressions": 1,
-        "position": 9
+        "impressions": 2,
+        "position": 15.5
       },
       {
         "query": "emerald isle surf fishing report",
@@ -495,8 +505,8 @@
       {
         "query": "emerald isle surf report",
         "clicks": 0,
-        "impressions": 25,
-        "position": 13.9
+        "impressions": 26,
+        "position": 14.4
       },
       {
         "query": "emerald isle tide",
@@ -541,10 +551,16 @@
         "position": 9
       },
       {
+        "query": "free surf forecast",
+        "clicks": 0,
+        "impressions": 14,
+        "position": 10.8
+      },
+      {
         "query": "free surf report",
         "clicks": 0,
-        "impressions": 23,
-        "position": 9.0
+        "impressions": 24,
+        "position": 8.6
       },
       {
         "query": "free surfline alternative",
@@ -597,8 +613,8 @@
       {
         "query": "how to oriented beach",
         "clicks": 0,
-        "impressions": 6,
-        "position": 5.5
+        "impressions": 8,
+        "position": 5.6
       },
       {
         "query": "how to oriented coast",
@@ -742,33 +758,27 @@
     "top_pages": [
       {
         "page": "/compare/surfline",
-        "clicks": 12,
-        "impressions": 173,
-        "position": 10.2
-      },
-      {
-        "page": "/",
-        "clicks": 3,
-        "impressions": 130,
-        "position": 20
+        "clicks": 10,
+        "impressions": 170,
+        "position": 10.3
       },
       {
         "page": "/regions/puerto-rico",
         "clicks": 3,
-        "impressions": 127,
-        "position": 10.4
+        "impressions": 120,
+        "position": 10.5
       },
       {
-        "page": "/compare/magicseaweed",
+        "page": "/",
         "clicks": 2,
-        "impressions": 24,
-        "position": 13.8
+        "impressions": 125,
+        "position": 21.3
       },
       {
         "page": "/forecast/carolina-beach",
         "clicks": 2,
-        "impressions": 170,
-        "position": 11.0
+        "impressions": 167,
+        "position": 10.6
       },
       {
         "page": "/forecast/flagler-beach-fl",
@@ -779,14 +789,20 @@
       {
         "page": "/forecast/key-west-fl",
         "clicks": 2,
-        "impressions": 35,
-        "position": 9.5
+        "impressions": 34,
+        "position": 9.8
       },
       {
         "page": "/about",
         "clicks": 1,
         "impressions": 33,
         "position": 13.7
+      },
+      {
+        "page": "/compare/magicseaweed",
+        "clicks": 1,
+        "impressions": 24,
+        "position": 13.8
       },
       {
         "page": "/forecast/buffalo-ny",
@@ -797,14 +813,14 @@
       {
         "page": "/forecast/half-moon-bay-ca",
         "clicks": 1,
-        "impressions": 18,
-        "position": 10.8
+        "impressions": 16,
+        "position": 10.9
       },
       {
         "page": "/forecast/laguna-beach-ca",
         "clicks": 1,
-        "impressions": 32,
-        "position": 9.2
+        "impressions": 29,
+        "position": 9.3
       },
       {
         "page": "/forecast/oc-md-inlet-cam",
@@ -815,56 +831,56 @@
       {
         "page": "/forecast/san-clemente-ca",
         "clicks": 1,
-        "impressions": 64,
-        "position": 26.9
+        "impressions": 66,
+        "position": 27.8
       },
       {
         "page": "/forecast/santa-cruz-ca",
         "clicks": 1,
-        "impressions": 67,
-        "position": 12.1
+        "impressions": 63,
+        "position": 12.8
       },
       {
         "page": "/forecast/surf-city-pier-north",
         "clicks": 1,
-        "impressions": 93,
-        "position": 18.5
+        "impressions": 94,
+        "position": 18.6
       },
       {
         "page": "/learn/beach-orientation-and-waves",
         "clicks": 1,
-        "impressions": 266,
+        "impressions": 264,
         "position": 6.3
       },
       {
         "page": "/locations",
         "clicks": 1,
-        "impressions": 116,
-        "position": 31.1
+        "impressions": 111,
+        "position": 31.9
       },
       {
         "page": "/regions/oregon-coast",
         "clicks": 1,
         "impressions": 16,
-        "position": 7.7
+        "position": 7.4
       },
       {
         "page": "/accuracy",
         "clicks": 0,
-        "impressions": 53,
-        "position": 16.7
+        "impressions": 54,
+        "position": 16.9
       },
       {
         "page": "/faq",
         "clicks": 0,
-        "impressions": 27,
-        "position": 6.7
+        "impressions": 26,
+        "position": 6.9
       },
       {
         "page": "/forecast/aguadilla-crash-boat-pr",
         "clicks": 0,
-        "impressions": 142,
-        "position": 10.3
+        "impressions": 140,
+        "position": 10.4
       },
       {
         "page": "/forecast/asbury-park-nj",
@@ -887,8 +903,8 @@
       {
         "page": "/forecast/avalon-nj",
         "clicks": 0,
-        "impressions": 7,
-        "position": 9.4
+        "impressions": 6,
+        "position": 9.3
       },
       {
         "page": "/forecast/avon-pier",
@@ -899,8 +915,8 @@
       {
         "page": "/forecast/belmar-nj",
         "clicks": 0,
-        "impressions": 4,
-        "position": 20.5
+        "impressions": 3,
+        "position": 20.7
       },
       {
         "page": "/forecast/bethany-beach-de",
@@ -917,8 +933,8 @@
       {
         "page": "/forecast/cape-may-cove-nj",
         "clicks": 0,
-        "impressions": 5,
-        "position": 10.2
+        "impressions": 4,
+        "position": 10
       },
       {
         "page": "/forecast/cape-may-nj",
@@ -935,8 +951,8 @@
       {
         "page": "/forecast/chicago-montrose-beach-il",
         "clicks": 0,
-        "impressions": 21,
-        "position": 7.8
+        "impressions": 20,
+        "position": 7.6
       },
       {
         "page": "/forecast/clearwater-beach-fl",
@@ -947,14 +963,14 @@
       {
         "page": "/forecast/cleveland-edgewater-oh",
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 27,
         "position": 7.3
       },
       {
         "page": "/forecast/cocoa-beach-pier-fl",
         "clicks": 0,
-        "impressions": 80,
-        "position": 35.9
+        "impressions": 83,
+        "position": 36.0
       },
       {
         "page": "/forecast/daytona-beach-fl",
@@ -983,8 +999,8 @@
       {
         "page": "/forecast/dewey-beach-de",
         "clicks": 0,
-        "impressions": 5,
-        "position": 10.2
+        "impressions": 6,
+        "position": 10.3
       },
       {
         "page": "/forecast/east-hampton-beach-ny",
@@ -995,44 +1011,44 @@
       {
         "page": "/forecast/emerald-isle-nc",
         "clicks": 0,
-        "impressions": 155,
-        "position": 17.9
+        "impressions": 159,
+        "position": 17.8
       },
       {
         "page": "/forecast/encinitas-moonlight-beach-ca",
         "clicks": 0,
-        "impressions": 6,
-        "position": 9.8
+        "impressions": 7,
+        "position": 9.9
       },
       {
         "page": "/forecast/fire-island-ny",
         "clicks": 0,
         "impressions": 5,
-        "position": 8
+        "position": 9.8
       },
       {
         "page": "/forecast/folly-beach-sc",
         "clicks": 0,
         "impressions": 29,
-        "position": 12.1
+        "position": 12.4
       },
       {
         "page": "/forecast/fort-lauderdale-fl",
         "clicks": 0,
-        "impressions": 27,
+        "impressions": 26,
         "position": 9.3
       },
       {
         "page": "/forecast/fort-myers-beach-fl",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "position": 11
       },
       {
         "page": "/forecast/frankfort-mi",
         "clicks": 0,
-        "impressions": 4,
-        "position": 6.2
+        "impressions": 5,
+        "position": 7.2
       },
       {
         "page": "/forecast/galveston-tx",
@@ -1043,44 +1059,44 @@
       {
         "page": "/forecast/garden-city-beach-sc",
         "clicks": 0,
-        "impressions": 13,
-        "position": 8
+        "impressions": 14,
+        "position": 8.2
       },
       {
         "page": "/forecast/grand-haven-mi",
         "clicks": 0,
-        "impressions": 8,
-        "position": 9.5
+        "impressions": 11,
+        "position": 9
       },
       {
         "page": "/forecast/gulf-shores-al",
         "clicks": 0,
-        "impressions": 18,
-        "position": 8.6
+        "impressions": 17,
+        "position": 8.8
       },
       {
         "page": "/forecast/hermosa-beach-ca",
         "clicks": 0,
         "impressions": 29,
-        "position": 9.9
+        "position": 9.6
       },
       {
         "page": "/forecast/hilton-head-island-sc",
         "clicks": 0,
-        "impressions": 22,
-        "position": 9.4
+        "impressions": 23,
+        "position": 9.3
       },
       {
         "page": "/forecast/hollywood-beach-fl",
         "clicks": 0,
-        "impressions": 15,
-        "position": 9.3
+        "impressions": 16,
+        "position": 9.2
       },
       {
         "page": "/forecast/huntington-beach-ca",
         "clicks": 0,
-        "impressions": 20,
-        "position": 12.6
+        "impressions": 17,
+        "position": 12.2
       },
       {
         "page": "/forecast/indian-rocks-beach-fl",
@@ -1091,20 +1107,20 @@
       {
         "page": "/forecast/isabela-jobos-pr",
         "clicks": 0,
-        "impressions": 19,
-        "position": 7.7
+        "impressions": 20,
+        "position": 8.2
       },
       {
         "page": "/forecast/isle-of-palms-sc",
         "clicks": 0,
-        "impressions": 14,
-        "position": 9.1
+        "impressions": 12,
+        "position": 9.6
       },
       {
         "page": "/forecast/jacksonville-beach-fl",
         "clicks": 0,
-        "impressions": 5,
-        "position": 9
+        "impressions": 4,
+        "position": 9.2
       },
       {
         "page": "/forecast/juno-beach-fl",
@@ -1115,20 +1131,20 @@
       {
         "page": "/forecast/jupiter-beach-fl",
         "clicks": 0,
-        "impressions": 10,
-        "position": 10.5
+        "impressions": 9,
+        "position": 10.4
       },
       {
         "page": "/forecast/kitty-hawk",
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 15,
         "position": 8.7
       },
       {
         "page": "/forecast/kure-beach",
         "clicks": 0,
-        "impressions": 7,
-        "position": 10.1
+        "impressions": 6,
+        "position": 10
       },
       {
         "page": "/forecast/lido-beach-ny",
@@ -1151,8 +1167,8 @@
       {
         "page": "/forecast/madeira-beach-fl",
         "clicks": 0,
-        "impressions": 4,
-        "position": 9
+        "impressions": 5,
+        "position": 9.2
       },
       {
         "page": "/forecast/malibu-ca",
@@ -1175,20 +1191,20 @@
       {
         "page": "/forecast/marquette-mi",
         "clicks": 0,
-        "impressions": 6,
-        "position": 8.8
+        "impressions": 7,
+        "position": 8.7
       },
       {
         "page": "/forecast/miami-beach-fl",
         "clicks": 0,
-        "impressions": 37,
-        "position": 11.3
+        "impressions": 35,
+        "position": 11.5
       },
       {
         "page": "/forecast/montauk-ny",
         "clicks": 0,
-        "impressions": 105,
-        "position": 12.5
+        "impressions": 103,
+        "position": 12.8
       },
       {
         "page": "/forecast/myrtle-beach-sc",
@@ -1205,14 +1221,14 @@
       {
         "page": "/forecast/nags-head-jennettes-pier",
         "clicks": 0,
-        "impressions": 73,
-        "position": 19.5
+        "impressions": 66,
+        "position": 20.1
       },
       {
         "page": "/forecast/naples-pier-fl",
         "clicks": 0,
-        "impressions": 12,
-        "position": 9.4
+        "impressions": 11,
+        "position": 9.5
       },
       {
         "page": "/forecast/narragansett-ri",
@@ -1230,13 +1246,13 @@
         "page": "/forecast/new-smyrna-beach-fl",
         "clicks": 0,
         "impressions": 36,
-        "position": 10.7
+        "position": 10.4
       },
       {
         "page": "/forecast/north-topsail-island",
         "clicks": 0,
-        "impressions": 71,
-        "position": 20.4
+        "impressions": 68,
+        "position": 21
       },
       {
         "page": "/forecast/oc-md-beach-cam",
@@ -1247,7 +1263,7 @@
       {
         "page": "/forecast/ocean-city-nj",
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 15,
         "position": 10.6
       },
       {
@@ -1283,13 +1299,13 @@
       {
         "page": "/forecast/panama-city-beach-fl",
         "clicks": 0,
-        "impressions": 5,
-        "position": 12.4
+        "impressions": 6,
+        "position": 12
       },
       {
         "page": "/forecast/pensacola-beach-fl",
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 12,
         "position": 12.3
       },
       {
@@ -1301,8 +1317,8 @@
       {
         "page": "/forecast/pismo-beach-ca",
         "clicks": 0,
-        "impressions": 23,
-        "position": 9.5
+        "impressions": 18,
+        "position": 9.7
       },
       {
         "page": "/forecast/point-arena-ca",
@@ -1313,8 +1329,8 @@
       {
         "page": "/forecast/port-aransas-tx",
         "clicks": 0,
-        "impressions": 3,
-        "position": 9.3
+        "impressions": 4,
+        "position": 8.8
       },
       {
         "page": "/forecast/presque-isle-pa",
@@ -1325,14 +1341,14 @@
       {
         "page": "/forecast/rehoboth-beach-de",
         "clicks": 0,
-        "impressions": 5,
-        "position": 9
+        "impressions": 6,
+        "position": 8.7
       },
       {
         "page": "/forecast/rincon-domes-pr",
         "clicks": 0,
-        "impressions": 23,
-        "position": 9.0
+        "impressions": 22,
+        "position": 8.9
       },
       {
         "page": "/forecast/rochester-ontario-beach-ny",
@@ -1355,34 +1371,22 @@
         "position": 13
       },
       {
-        "query": "free surf forecast",
-        "clicks": 1,
-        "impressions": 18,
-        "position": 11.6
-      },
-      {
         "query": "puerto rico surf report",
         "clicks": 1,
-        "impressions": 17,
-        "position": 9.2
+        "impressions": 16,
+        "position": 9.4
       },
       {
         "query": "surf forecast puerto rico",
         "clicks": 1,
-        "impressions": 19,
-        "position": 11
+        "impressions": 17,
+        "position": 10.9
       },
       {
         "query": "surf forecast surf city nc",
         "clicks": 1,
         "impressions": 18,
         "position": 10.8
-      },
-      {
-        "query": "yes",
-        "clicks": 1,
-        "impressions": 1,
-        "position": 8
       },
       {
         "query": "aguadilla surf report",
@@ -1459,8 +1463,8 @@
       {
         "query": "emerald isle nc surf report",
         "clicks": 0,
-        "impressions": 1,
-        "position": 9
+        "impressions": 2,
+        "position": 15.5
       },
       {
         "query": "emerald isle surf fishing report",
@@ -1477,8 +1481,8 @@
       {
         "query": "emerald isle surf report",
         "clicks": 0,
-        "impressions": 25,
-        "position": 13.9
+        "impressions": 26,
+        "position": 14.4
       },
       {
         "query": "forego topsail online",
@@ -1487,10 +1491,16 @@
         "position": 9
       },
       {
+        "query": "free surf forecast",
+        "clicks": 0,
+        "impressions": 14,
+        "position": 10.8
+      },
+      {
         "query": "free surf report",
         "clicks": 0,
-        "impressions": 23,
-        "position": 9.0
+        "impressions": 24,
+        "position": 8.6
       },
       {
         "query": "free surfline alternative",
@@ -1565,48 +1575,353 @@
         "position": 22
       }
     ],
-    "inspection": {},
-    "inspection_cursor": 0,
+    "inspection": {
+      "/": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-22T11:59:13Z"
+      },
+      "/locations": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-28T02:28:01Z"
+      },
+      "/about": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-13T18:01:56Z"
+      },
+      "/glossary": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-07T12:45:05Z"
+      },
+      "/faq": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-16T22:54:32Z"
+      },
+      "/accuracy": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-16T04:08:15Z"
+      },
+      "/compare/surfline": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-13T15:31:56Z"
+      },
+      "/compare/magicseaweed": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-21T06:41:05Z"
+      },
+      "/learn": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-28T04:20:34Z"
+      },
+      "/learn/how-to-read-a-surf-forecast": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-02T20:43:23Z"
+      },
+      "/learn/wave-period-explained": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T08:20:04Z"
+      },
+      "/learn/what-is-a-swell-window": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-28T21:59:24Z"
+      },
+      "/learn/best-tide-for-surfing": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-08-20T11:07:24Z"
+      },
+      "/learn/beach-orientation-and-waves": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T06:53:59Z"
+      },
+      "/learn/reading-buoy-reports": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T08:11:14Z"
+      },
+      "/learn/storms-and-groundswell": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-07T13:00:05Z"
+      },
+      "/learn/surf-safety-basics": {
+        "verdict": "NEUTRAL",
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-08-30T11:37:48Z"
+      },
+      "/regions": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-07T18:19:55Z"
+      },
+      "/regions/outer-banks": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-13T12:07:23Z"
+      },
+      "/regions/north-carolina-coast": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-27T01:39:50Z"
+      },
+      "/regions/virginia-coast": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-25T16:52:57Z"
+      },
+      "/regions/jersey-shore": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T18:12:48Z"
+      },
+      "/regions/long-island": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-13T09:16:56Z"
+      },
+      "/regions/florida-space-coast": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-10-07T18:34:05Z"
+      },
+      "/regions/southern-california": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-04T22:27:02Z"
+      },
+      "/regions/northern-california": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-08-31T19:48:38Z"
+      },
+      "/regions/oregon-coast": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-05T05:57:02Z"
+      },
+      "/regions/hawaii-north-shore": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-28T11:13:04Z"
+      },
+      "/regions/delmarva": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-06T09:45:03Z"
+      },
+      "/regions/south-carolina-georgia": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T08:29:27Z"
+      },
+      "/regions/new-england": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-06T03:07:03Z"
+      },
+      "/regions/gulf-coast": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T07:26:56Z"
+      },
+      "/regions/great-lakes": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-22T00:50:17Z"
+      },
+      "/regions/puerto-rico": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-01T22:59:40Z"
+      },
+      "/forecast/aguadilla-crash-boat-pr": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-28T06:13:02Z"
+      },
+      "/forecast/asbury-park-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-05T07:06:47Z"
+      },
+      "/forecast/atlantic-beach-nc": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-05T10:47:23Z"
+      },
+      "/forecast/atlantic-city-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T03:11:30Z"
+      },
+      "/forecast/avalon-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-08-31T08:51:12Z"
+      },
+      "/forecast/avon-pier": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T01:36:56Z"
+      },
+      "/forecast/bandon-or": {
+        "verdict": "NEUTRAL",
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-09-08T00:10:10Z"
+      },
+      "/forecast/belmar-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T07:06:29Z"
+      },
+      "/forecast/bethany-beach-de": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-03T11:05:10Z"
+      },
+      "/forecast/boca-grande-fl": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-09T02:51:58Z"
+      },
+      "/forecast/buffalo-ny": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-07T14:06:31Z"
+      },
+      "/forecast/cape-may-cove-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-07T16:40:10Z"
+      },
+      "/forecast/cape-may-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-30T01:47:28Z"
+      },
+      "/forecast/carolina-beach": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-01T15:16:27Z"
+      },
+      "/forecast/carolina-beach-center-pier": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-06T09:41:52Z"
+      },
+      "/forecast/chicago-montrose-beach-il": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-28T23:47:01Z"
+      },
+      "/forecast/clearwater-beach-fl": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-09T03:48:13Z"
+      },
+      "/forecast/cleveland-edgewater-oh": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-07T15:30:42Z"
+      },
+      "/forecast/cocoa-beach-pier-fl": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-07T20:26:53Z"
+      },
+      "/forecast/daytona-beach-fl": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-08-31T11:32:27Z"
+      },
+      "/forecast/deal-nj": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-19T05:39:08Z"
+      },
+      "/forecast/deerfield-beach-fl": {
+        "verdict": "NEUTRAL",
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-09-05T22:50:13Z"
+      },
+      "/forecast/del-mar-ca": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-07T11:47:48Z"
+      },
+      "/forecast/destin-fl": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-12T07:04:25Z"
+      },
+      "/forecast/dewey-beach-de": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-11-03T13:32:29Z"
+      },
+      "/forecast/east-hampton-beach-ny": {
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-09-08T05:10:10Z"
+      }
+    },
+    "inspection_cursor": 60,
     "inspection_summary": {
-      "checked": 0,
-      "indexed": 0,
-      "not_indexed": 0
+      "checked": 60,
+      "indexed": 57,
+      "not_indexed": 3
     }
   },
   "cloudflare": {
     "window_days": 7,
-    "pageviews": 129,
+    "pageviews": 152,
     "top_paths": [
       {
         "path": "/",
-        "views": 48
+        "views": 53
+      },
+      {
+        "path": "/locations",
+        "views": 8
       },
       {
         "path": "/forecast/carolina-beach",
-        "views": 7
+        "views": 6
+      },
+      {
+        "path": "/forecast/pipeline-north-shore-hi",
+        "views": 6
       },
       {
         "path": "/forecast/topsail-beach",
-        "views": 6
+        "views": 5
+      },
+      {
+        "path": "/compare/surfline",
+        "views": 5
       },
       {
         "path": "/forecast/emerald-isle-nc",
         "views": 4
       },
       {
-        "path": "/forecast/nags-head-jennettes-pier",
-        "views": 4
-      },
-      {
-        "path": "/locations",
+        "path": "/forecast/pismo-beach-ca",
         "views": 3
       },
       {
-        "path": "/compare/surfline",
-        "views": 3
-      },
-      {
-        "path": "/ig",
+        "path": "/forecast/cape-may-cove-nj",
         "views": 3
       },
       {
@@ -1618,7 +1933,19 @@
         "views": 3
       },
       {
-        "path": "/forecast/aguadilla-crash-boat-pr",
+        "path": "/forecast/nags-head-jennettes-pier",
+        "views": 3
+      },
+      {
+        "path": "/ig",
+        "views": 3
+      },
+      {
+        "path": "/learn/wave-period-explained",
+        "views": 2
+      },
+      {
+        "path": "/forecast/gulf-shores-al",
         "views": 2
       },
       {
@@ -1630,27 +1957,19 @@
         "views": 2
       },
       {
-        "path": "/forecast/pipeline-north-shore-hi",
+        "path": "/learn",
+        "views": 2
+      },
+      {
+        "path": "/forecast/long-beach-island-nj",
         "views": 1
       },
       {
-        "path": "/forecast/pistol-river-or",
+        "path": "/forecast/oak-island",
         "views": 1
       },
       {
-        "path": "/forecast/sheboygan-wi",
-        "views": 1
-      },
-      {
-        "path": "/forecast/carolina-beach-center-pier",
-        "views": 1
-      },
-      {
-        "path": "/forecast/santa-monica-ca",
-        "views": 1
-      },
-      {
-        "path": "/forecast/miami-beach-fl",
+        "path": "/forecast/seal-beach-ca",
         "views": 1
       },
       {
@@ -1658,23 +1977,15 @@
         "views": 1
       },
       {
-        "path": "/forecast/oc-md-hyatt-place-oceanfront",
+        "path": "/regions/florida-space-coast",
         "views": 1
       },
       {
-        "path": "/forecast/rehoboth-beach-de",
+        "path": "/forecast/bethany-beach-de",
         "views": 1
       },
       {
-        "path": "/about",
-        "views": 1
-      },
-      {
-        "path": "/forecast/oswego-ny",
-        "views": 1
-      },
-      {
-        "path": "/forecast/pismo-beach-ca",
+        "path": "/forecast/wb-mercers-pier",
         "views": 1
       }
     ],
@@ -1685,11 +1996,11 @@
       },
       {
         "host": "freesurfforecast.com",
-        "views": 25
+        "views": 46
       },
       {
         "host": "www.google.com",
-        "views": 10
+        "views": 12
       },
       {
         "host": "www.facebook.com",
@@ -1716,67 +2027,76 @@
   "web_vitals": {
     "percentile": "p75",
     "sitewide_7d": {
-      "samples": 110,
+      "samples": 136,
       "cumulativeLayoutShiftP75": 0.001,
-      "firstContentfulPaintP75_ms": 1039.0,
-      "interactionToNextPaintP75_ms": 64.0,
-      "largestContentfulPaintP75_ms": 2037.0,
-      "timeToFirstByteP75_ms": 514.0
+      "firstContentfulPaintP75_ms": 880.0,
+      "interactionToNextPaintP75_ms": 72.0,
+      "largestContentfulPaintP75_ms": 1936.0,
+      "timeToFirstByteP75_ms": 477.0
     },
     "sitewide_1d": {
-      "samples": 9,
-      "cumulativeLayoutShiftP75": 0.007,
-      "firstContentfulPaintP75_ms": 1864.0,
-      "interactionToNextPaintP75_ms": 64.0,
-      "largestContentfulPaintP75_ms": 4948.0,
-      "timeToFirstByteP75_ms": 928.0
+      "samples": 33,
+      "cumulativeLayoutShiftP75": 0.001,
+      "firstContentfulPaintP75_ms": 850.0,
+      "interactionToNextPaintP75_ms": 96.0,
+      "largestContentfulPaintP75_ms": 1508.0,
+      "timeToFirstByteP75_ms": 475.0
     },
     "cls_spread_7d": {
-      "samples": 110,
-      "cumulativeLayoutShiftP25": 0.001,
+      "samples": 136,
+      "cumulativeLayoutShiftP25": 0,
       "cumulativeLayoutShiftP50": 0.001,
       "cumulativeLayoutShiftP75": 0.001,
       "cumulativeLayoutShiftP90": 0.005,
       "cumulativeLayoutShiftP95": 0.08,
-      "cumulativeLayoutShiftP99": 0.08,
-      "cumulativeLayoutShiftP999": 0.08
+      "cumulativeLayoutShiftP99": 0.44,
+      "cumulativeLayoutShiftP999": 0.44
     },
     "by_path_7d": [
       {
         "requestPath": "/",
-        "samples": 40,
+        "samples": 47,
         "cumulativeLayoutShiftP75": 0.001,
-        "firstContentfulPaintP75_ms": 921.0,
+        "firstContentfulPaintP75_ms": 856.0,
         "interactionToNextPaintP75_ms": 64.0,
-        "largestContentfulPaintP75_ms": 2001.0,
-        "timeToFirstByteP75_ms": 506.0
-      },
-      {
-        "requestPath": "/forecast/aguadilla-crash-boat-pr",
-        "samples": 3,
-        "cumulativeLayoutShiftP75": 0.005,
-        "firstContentfulPaintP75_ms": 7936.0,
-        "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 10888.0,
-        "timeToFirstByteP75_ms": 3191.0
+        "largestContentfulPaintP75_ms": 1910.0,
+        "timeToFirstByteP75_ms": 463.0
       },
       {
         "requestPath": "/locations",
-        "samples": 3,
-        "cumulativeLayoutShiftP75": -1,
-        "firstContentfulPaintP75_ms": 296.0,
-        "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 296.0,
+        "samples": 9,
+        "cumulativeLayoutShiftP75": 0,
+        "firstContentfulPaintP75_ms": 316.0,
+        "interactionToNextPaintP75_ms": 16.0,
+        "largestContentfulPaintP75_ms": 316.0,
         "timeToFirstByteP75_ms": 267.0
       },
       {
-        "requestPath": "/compare/surfline",
-        "samples": 3,
+        "requestPath": "/forecast/pipeline-north-shore-hi",
+        "samples": 6,
         "cumulativeLayoutShiftP75": 0,
-        "firstContentfulPaintP75_ms": 2952.0,
+        "firstContentfulPaintP75_ms": 344.0,
+        "interactionToNextPaintP75_ms": 96.0,
+        "largestContentfulPaintP75_ms": 344.0,
+        "timeToFirstByteP75_ms": 269.0
+      },
+      {
+        "requestPath": "/compare/surfline",
+        "samples": 5,
+        "cumulativeLayoutShiftP75": 0,
+        "firstContentfulPaintP75_ms": 720.0,
         "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 2952.0,
-        "timeToFirstByteP75_ms": 1674.0
+        "largestContentfulPaintP75_ms": 720.0,
+        "timeToFirstByteP75_ms": 685.0
+      },
+      {
+        "requestPath": "/forecast/gulf-shores-al",
+        "samples": 3,
+        "cumulativeLayoutShiftP75": 0.001,
+        "firstContentfulPaintP75_ms": 2140.0,
+        "interactionToNextPaintP75_ms": -0.0,
+        "largestContentfulPaintP75_ms": 3880.0,
+        "timeToFirstByteP75_ms": 1018.0
       },
       {
         "requestPath": "/forecast/pistol-river-or",
@@ -1824,6 +2144,24 @@
         "timeToFirstByteP75_ms": 277.0
       },
       {
+        "requestPath": "/forecast/presque-isle-pa",
+        "samples": 2,
+        "cumulativeLayoutShiftP75": 0.001,
+        "firstContentfulPaintP75_ms": 196.0,
+        "interactionToNextPaintP75_ms": -0.0,
+        "largestContentfulPaintP75_ms": 1216.0,
+        "timeToFirstByteP75_ms": 38.0
+      },
+      {
+        "requestPath": "/forecast/cape-may-cove-nj",
+        "samples": 2,
+        "cumulativeLayoutShiftP75": -1,
+        "firstContentfulPaintP75_ms": 1142.0,
+        "interactionToNextPaintP75_ms": -0.0,
+        "largestContentfulPaintP75_ms": 6290.0,
+        "timeToFirstByteP75_ms": 838.0
+      },
+      {
         "requestPath": "/forecast/wrightsville-beach",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0.001,
@@ -1833,13 +2171,13 @@
         "timeToFirstByteP75_ms": 176.0
       },
       {
-        "requestPath": "/learn/reading-buoy-reports",
+        "requestPath": "/regions/florida-space-coast",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0,
-        "firstContentfulPaintP75_ms": 2344.0,
+        "firstContentfulPaintP75_ms": 544.0,
         "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 2344.0,
-        "timeToFirstByteP75_ms": 1599.0
+        "largestContentfulPaintP75_ms": 544.0,
+        "timeToFirstByteP75_ms": 477.0
       },
       {
         "requestPath": "/forecast/pensacola-beach-fl",
@@ -1869,6 +2207,15 @@
         "timeToFirstByteP75_ms": 28.0
       },
       {
+        "requestPath": "/learn",
+        "samples": 2,
+        "cumulativeLayoutShiftP75": 0,
+        "firstContentfulPaintP75_ms": 568.0,
+        "interactionToNextPaintP75_ms": -0.0,
+        "largestContentfulPaintP75_ms": 568.0,
+        "timeToFirstByteP75_ms": 506.0
+      },
+      {
         "requestPath": "/forecast/westport-wa",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0.001,
@@ -1878,24 +2225,6 @@
         "timeToFirstByteP75_ms": 56.0
       },
       {
-        "requestPath": "/forecast/fort-myers-beach-fl",
-        "samples": 2,
-        "cumulativeLayoutShiftP75": 0.001,
-        "firstContentfulPaintP75_ms": 928.0,
-        "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 1936.0,
-        "timeToFirstByteP75_ms": 514.0
-      },
-      {
-        "requestPath": "/forecast/emerald-isle-nc",
-        "samples": 2,
-        "cumulativeLayoutShiftP75": 0,
-        "firstContentfulPaintP75_ms": 412.0,
-        "interactionToNextPaintP75_ms": 72.0,
-        "largestContentfulPaintP75_ms": 3367.0,
-        "timeToFirstByteP75_ms": 343.0
-      },
-      {
         "requestPath": "/forecast/st-joseph-mi",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0.001,
@@ -1903,70 +2232,64 @@
         "interactionToNextPaintP75_ms": -0.0,
         "largestContentfulPaintP75_ms": 2664.0,
         "timeToFirstByteP75_ms": 1048.0
-      },
-      {
-        "requestPath": "/forecast/ormond-beach-fl",
-        "samples": 1,
-        "cumulativeLayoutShiftP75": 0.001,
-        "firstContentfulPaintP75_ms": 4896.0,
-        "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 6140.0,
-        "timeToFirstByteP75_ms": 1454.0
-      },
-      {
-        "requestPath": "/learn/wave-period-explained",
-        "samples": 1,
-        "cumulativeLayoutShiftP75": 0,
-        "firstContentfulPaintP75_ms": 14116.0,
-        "interactionToNextPaintP75_ms": -0.0,
-        "largestContentfulPaintP75_ms": 14116.0,
-        "timeToFirstByteP75_ms": 13806.0
       }
     ],
     "by_device_7d": [
       {
         "deviceType": "desktop",
-        "samples": 74,
+        "samples": 75,
         "cumulativeLayoutShiftP75": 0.001,
-        "firstContentfulPaintP75_ms": 1412.0,
+        "firstContentfulPaintP75_ms": 1140.0,
         "interactionToNextPaintP75_ms": 80.0,
         "largestContentfulPaintP75_ms": 2488.0,
-        "timeToFirstByteP75_ms": 928.0
+        "timeToFirstByteP75_ms": 770.0
       },
       {
         "deviceType": "mobile",
-        "samples": 36,
+        "samples": 61,
         "cumulativeLayoutShiftP75": 0,
-        "firstContentfulPaintP75_ms": 728.0,
+        "firstContentfulPaintP75_ms": 579.0,
         "interactionToNextPaintP75_ms": 64.0,
-        "largestContentfulPaintP75_ms": 1900.0,
-        "timeToFirstByteP75_ms": 352.0
+        "largestContentfulPaintP75_ms": 1508.0,
+        "timeToFirstByteP75_ms": 389.0
       }
     ],
     "cls_elements_7d": [
       {
         "cumulativeLayoutShiftElement": "",
         "cumulativeLayoutShiftPath": "/",
-        "samples": 28,
-        "cumulativeLayoutShiftP75": 0
-      },
-      {
-        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
-        "cumulativeLayoutShiftPath": "/",
-        "samples": 7,
-        "cumulativeLayoutShiftP75": 0.001
-      },
-      {
-        "cumulativeLayoutShiftElement": "",
-        "cumulativeLayoutShiftPath": "/compare/surfline",
-        "samples": 3,
+        "samples": 35,
         "cumulativeLayoutShiftP75": 0
       },
       {
         "cumulativeLayoutShiftElement": "",
         "cumulativeLayoutShiftPath": "/locations",
+        "samples": 9,
+        "cumulativeLayoutShiftP75": 0
+      },
+      {
+        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
+        "cumulativeLayoutShiftPath": "/",
+        "samples": 6,
+        "cumulativeLayoutShiftP75": 0.001
+      },
+      {
+        "cumulativeLayoutShiftElement": "",
+        "cumulativeLayoutShiftPath": "/forecast/pipeline-north-shore-hi",
+        "samples": 5,
+        "cumulativeLayoutShiftP75": 0
+      },
+      {
+        "cumulativeLayoutShiftElement": "",
+        "cumulativeLayoutShiftPath": "/compare/surfline",
+        "samples": 5,
+        "cumulativeLayoutShiftP75": 0
+      },
+      {
+        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
+        "cumulativeLayoutShiftPath": "/forecast/gulf-shores-al",
         "samples": 3,
-        "cumulativeLayoutShiftP75": -1
+        "cumulativeLayoutShiftP75": 0.001
       },
       {
         "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
@@ -1976,7 +2299,13 @@
       },
       {
         "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
-        "cumulativeLayoutShiftPath": "/forecast/st-joseph-mi",
+        "cumulativeLayoutShiftPath": "/forecast/presque-isle-pa",
+        "samples": 2,
+        "cumulativeLayoutShiftP75": 0.001
+      },
+      {
+        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
+        "cumulativeLayoutShiftPath": "/forecast/ocracoke",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0.001
       },
@@ -1988,21 +2317,15 @@
       },
       {
         "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
-        "cumulativeLayoutShiftPath": "/forecast/westport-wa",
+        "cumulativeLayoutShiftPath": "/forecast/rehoboth-beach-de",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0.001
       },
       {
         "cumulativeLayoutShiftElement": "",
-        "cumulativeLayoutShiftPath": "/learn/reading-buoy-reports",
+        "cumulativeLayoutShiftPath": "/regions/florida-space-coast",
         "samples": 2,
         "cumulativeLayoutShiftP75": 0
-      },
-      {
-        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
-        "cumulativeLayoutShiftPath": "/forecast/ocracoke",
-        "samples": 2,
-        "cumulativeLayoutShiftP75": 0.001
       },
       {
         "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
@@ -2011,28 +2334,16 @@
         "cumulativeLayoutShiftP75": 0.001
       },
       {
-        "cumulativeLayoutShiftElement": "#current-conditions-stats>li.stat-item",
-        "cumulativeLayoutShiftPath": "/",
+        "cumulativeLayoutShiftElement": "",
+        "cumulativeLayoutShiftPath": "/learn",
         "samples": 2,
-        "cumulativeLayoutShiftP75": 0.005
-      },
-      {
-        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
-        "cumulativeLayoutShiftPath": "/forecast/pensacola-beach-fl",
-        "samples": 2,
-        "cumulativeLayoutShiftP75": 0.001
-      },
-      {
-        "cumulativeLayoutShiftElement": "html>body>header.header-wrap>nav.header-toolbar>div.header-toolbar-right",
-        "cumulativeLayoutShiftPath": "/forecast/rehoboth-beach-de",
-        "samples": 2,
-        "cumulativeLayoutShiftP75": 0.001
+        "cumulativeLayoutShiftP75": 0
       },
       {
         "cumulativeLayoutShiftElement": "",
-        "cumulativeLayoutShiftPath": "/ig",
-        "samples": 1,
-        "cumulativeLayoutShiftP75": -1
+        "cumulativeLayoutShiftPath": "/learn/wave-period-explained",
+        "samples": 2,
+        "cumulativeLayoutShiftP75": 0
       }
     ]
   },
@@ -2041,16 +2352,16 @@
       "/api/forecast?lat=34.43&lon=-77.55": {
         "label": "dynamic JSON",
         "statuses": [
-          "(absent)",
-          "(absent)"
+          "EXPIRED",
+          "HIT"
         ],
         "cached": true
       },
       "/static/og-image.png": {
         "label": "static asset",
         "statuses": [
-          "(absent)",
-          "(absent)"
+          "EXPIRED",
+          "HIT"
         ],
         "cached": true
       }
@@ -2058,11 +2369,108 @@
     "all_cached": true
   },
   "tide_stations": {
-    "checked": 0,
-    "review": [],
+    "checked": 15,
+    "review": [
+      {
+        "spot": "OC MD - Beach Cam",
+        "lat": 38.34,
+        "lon": -75.082,
+        "station": "8570255",
+        "station_name": "Keydash, Isle of Wight Bay",
+        "distance_km": 0.3,
+        "range_m": 0.506,
+        "reasons": [
+          "station name suggests enclosed water ('bay')"
+        ]
+      },
+      {
+        "spot": "OC MD - Hyatt Place Oceanfront",
+        "lat": 38.341,
+        "lon": -75.082,
+        "station": "8570255",
+        "station_name": "Keydash, Isle of Wight Bay",
+        "distance_km": 0.3,
+        "range_m": 0.506,
+        "reasons": [
+          "station name suggests enclosed water ('bay')"
+        ]
+      },
+      {
+        "spot": "OC MD - Park Place Beach",
+        "lat": 38.343,
+        "lon": -75.082,
+        "station": "8570255",
+        "station_name": "Keydash, Isle of Wight Bay",
+        "distance_km": 0.3,
+        "range_m": 0.506,
+        "reasons": [
+          "station name suggests enclosed water ('bay')"
+        ]
+      },
+      {
+        "spot": "OC MD - Grand Hotel Ocean View",
+        "lat": 38.346,
+        "lon": -75.081,
+        "station": "8570255",
+        "station_name": "Keydash, Isle of Wight Bay",
+        "distance_km": 0.6,
+        "range_m": 0.506,
+        "reasons": [
+          "station name suggests enclosed water ('bay')"
+        ]
+      },
+      {
+        "spot": "OC MD - Econo Lodge Beachfront",
+        "lat": 38.35,
+        "lon": -75.08,
+        "station": "8570255",
+        "station_name": "Keydash, Isle of Wight Bay",
+        "distance_km": 1.0,
+        "range_m": 0.506,
+        "reasons": [
+          "station name suggests enclosed water ('bay')"
+        ]
+      },
+      {
+        "spot": "Bethany Beach DE",
+        "lat": 38.5393,
+        "lon": -75.0549,
+        "station": "8558690",
+        "station_name": "Indian River Inlet (Coast Guard Station)",
+        "distance_km": 8.0,
+        "range_m": 0.782,
+        "reasons": [
+          "station name suggests enclosed water ('river')"
+        ]
+      },
+      {
+        "spot": "Cape May NJ",
+        "lat": 38.9351,
+        "lon": -74.906,
+        "station": "8535902",
+        "station_name": "Cape Island Creek, Cape May",
+        "distance_km": 1.4,
+        "range_m": 1.351,
+        "reasons": [
+          "station name suggests enclosed water ('creek')"
+        ]
+      },
+      {
+        "spot": "Wildwood NJ",
+        "lat": 38.9878,
+        "lon": -74.827,
+        "station": "8535838",
+        "station_name": "Wildwood Crest, Sunset Lake",
+        "distance_km": 1.3,
+        "range_m": 1.334,
+        "reasons": [
+          "station name suggests enclosed water ('lake')"
+        ]
+      }
+    ],
     "new": [],
     "seen_total": 58,
-    "cursor": 89,
+    "cursor": 104,
     "spots_total": 146
   }
 }
