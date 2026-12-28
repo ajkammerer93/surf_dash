@@ -498,6 +498,20 @@
             text-overflow: ellipsis;
         }
 
+        /* The Wave & Wind Forecast header also carries a 5-swatch legend and
+           the 7d/16d switch, more competing items than the other panel
+           headers have. The flex-shrink math above still fits everything,
+           but it settles on a sliver a character or two wide rather than
+           collapsing this element fully, leaving a stray clipped letter
+           instead of nothing. The location is already redundant with the
+           page's own heading, so below 600px this one instance is just
+           hidden outright instead of rendering a fragment. */
+        @media (max-width: 600px) {
+            #wave-wind-location {
+                display: none;
+            }
+        }
+
         .panel-badge {
             font-size: 9px;
             font-weight: 600;
@@ -3412,7 +3426,7 @@
                     <div class="panel-header">
                         <span class="panel-title">Wave &amp; Wind Forecast</span>
                         <span class="panel-badge" id="forecast-confidence-badge" style="display:none" title="Model confidence score"></span>
-                        <span class="panel-location"></span>
+                        <span class="panel-location" id="wave-wind-location"></span>
                         <div class="conditions-legend">
                             <span class="cond-key" id="legend-clean" title="Offshore wind or calm. Glassy or lightly textured surface."><span class="cond-swatch clean"></span><span class="cond-label">Clean</span></span>
                             <span class="cond-key" id="legend-cross-light" title="Light cross-shore wind. Minor texture, very surfable."><span class="cond-swatch cross-light"></span><span class="cond-label">Light cross</span></span>
