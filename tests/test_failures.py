@@ -453,7 +453,7 @@ class TestStaleForecastFallback:
         assert resp.status_code == 200
         body = resp.get_json()
         assert body['stale'] is True
-        assert body['fetched_at'].startswith('2026-')
+        assert body['fetched_at'].startswith(time.strftime('%Y-', time.gmtime()))
         assert body['forecast'][0]['wave_height'] == 1.0
         surf_app._cache.pop(key, None)
 

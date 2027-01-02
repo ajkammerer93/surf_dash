@@ -510,6 +510,17 @@
             #wave-wind-location {
                 display: none;
             }
+
+            /* Same sliver-instead-of-collapse problem as above: the Buoy
+               Observations header packs a title, a buoy-select dropdown and
+               a Live badge ahead of this timestamp, leaving it a character
+               or two of room instead of none -- a stray "J.." fragment
+               rather than the full date. Nothing else on the panel shows
+               this time, but the fragment doesn't convey it either, so it
+               is dropped the same way. */
+            #buoy-timestamp {
+                display: none;
+            }
         }
 
         .panel-badge {
